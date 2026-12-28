@@ -1,0 +1,903 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 232 (Friday, December 4, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 232 (Friday, December 4, 2026)]
+[Rules and Regulations]
+[Pages 79471-79477]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-24595]
+
+
+=======================================================================
+-----------------------------------------------------------------------
+
+FEDERAL RESERVE SYSTEM
+
+12 CFR Part 210
+
+[Docket No. R-1891]
+RIN 7100-AH23
+
+
+Collection of Checks and Other Items by Federal Reserve Banks and 
+Funds Transfers Through the Fedwire Funds Service and the FedNow 
+Service; Regulation J
+
+AGENCY: Board of Governors of the Federal Reserve System.
+
+ACTION: Final rule.
+
+-----------------------------------------------------------------------
+
+SUMMARY: The Board of Governors of the Federal Reserve System (Board) 
+is publishing final amendments to subpart C of Regulation J. The 
+amendments permit FedNow Service participants to use intermediary banks 
+other than Reserve Banks to send funds transfers through the FedNow 
+Service. The amendments align the FedNow Service with the Fedwire Funds 
+Service and will support private-sector innovation by allowing FedNow 
+participants to leverage additional intermediaries to support new use 
+cases.
+
+DATES: Effective January 4, 2027.
+
+FOR FURTHER INFORMATION CONTACT: Curtis M. Blair, Financial Institution 
+Policy Analyst III, Division of Reserve Bank Operations and Payment 
+Systems; or Corinne Milliken Van Ness, Senior Counsel, Legal Division, 
+Board of Governors of the Federal Reserve System: (202) 452-3000. For 
+users of TTY-TRS, please call 711 from any telephone, anywhere in the 
+United States or (202) 263-4869.
+
+SUPPLEMENTARY INFORMATION:
+
+I. Background
+
+    The Reserve Banks' FedNow Service launched in 2023 as a 24x7x365 
+interbank real-time gross settlement service that supports instant 
+payments in the United States.\1\ In 2022, the Board adopted a new 
+subpart C to Regulation J to govern funds transfers through the 
+service. Regulation J currently prohibits the use of intermediaries 
+other than Reserve Banks for funds transfers sent through the 
+service.\2\ This restriction means that a funds transfer sent through 
+the FedNow Service can only include two U.S. banks (other than a 
+Reserve
+
+[[Page 79472]]
+
+Bank), effectively restricting the service to domestic payments. When 
+the Board announced the FedNow Service details, it stated that, 
+although the service would initially support only domestic payments, 
+the Board would evaluate future expansion to allow cross-border 
+payments.\3\ Such expansion of the FedNow Service to support cross-
+border payments would advance the Board's broader mission of supporting 
+industry innovation and modernizing payment infrastructure to meet the 
+evolving needs of industry and end-users.
+---------------------------------------------------------------------------
+
+    \1\ ``FedNow'' is a registered service mark of the Reserve 
+Banks. The terms ``FedNow'' and ``the FedNow Service'' are used 
+interchangeably in this notice. A list of marks related to financial 
+services products that are offered to financial institutions by the 
+Reserve Banks is available at <a href="http://FRBservices.org">FRBservices.org</a>[supreg].
+    \2\ The terms ``intermediaries'' and ``intermediary banks'' are 
+used interchangeably in this notice to refer to intermediary banks 
+as set forth in Regulation J and the Uniform Commercial Code.
+    \3\ 85 FR 48522, 48527 (Aug. 11, 2020).
+---------------------------------------------------------------------------
+
+II. Overview of Proposal and Comments
+
+    On April 10, 2026, the Board published a notice of proposed 
+rulemaking (the Proposal) to amend subpart C of Regulation J to allow 
+FedNow Service participants to use intermediaries other than Reserve 
+Banks. The proposed amendments would align the FedNow Service with the 
+long-standing framework of the Fedwire Funds Service. By permitting 
+FedNow participants to use intermediaries other than Reserve Banks, the 
+proposed amendments would remove limitations on the use of 
+intermediaries before and after funds are sent through the FedNow 
+Service.\4\
+---------------------------------------------------------------------------
+
+    \4\ For example, in correspondent banking arrangements for 
+cross-border payments, intermediary banks facilitate transactions 
+between banks that lack direct relationships. The proposed changes 
+to Regulation J would allow the FedNow Service to be used with 
+intermediaries to settle the domestic portion of such cross-border 
+transactions.
+---------------------------------------------------------------------------
+
+    The Board received 35 comments from a variety of commenters, 
+including major banking associations, payment networks, credit unions, 
+industry groups, financial institutions, and individuals. Most 
+commenters expressed broad support for the Proposal. Many of these 
+commenters stated that the Proposal would allow expanded use of the 
+FedNow Service, particularly for cross-border transactions in which 
+correspondent banks serve as intermediaries. Commenters also noted that 
+the Proposal would reduce costs (especially for cross-border 
+transactions), enhance competition and innovation in the payments 
+ecosystem and align the FedNow Service with the Fedwire Funds Service. 
+Several commenters also highlighted that the Proposal would support 
+emerging payment types and enable new use cases in the evolving 
+payments landscape.
+    A small number of comments from individuals were not supportive of 
+the Proposal. These commenters generally raised concerns about 
+increased risks and potential for increased fees to end-users that may 
+result from allowing additional intermediary banks to be included in 
+the payment process. Some of these commenters also focused specifically 
+on cross-border payments and suggested that private-sector entities 
+(rather than the Federal Reserve) should drive solutions to cross-
+border payment frictions.
+    A few commenters provided specific recommendations related to the 
+proposed amendments to Regulation J. These comments are discussed in 
+Sections III.A, B, and C below. Section III.A addresses comments 
+related to designation of non-Reserve Bank intermediary banks. Section 
+III.B discusses comments related to reliance on intermediary bank 
+identifying numbers. Section III.C addresses comments regarding the 
+application of Regulation J's funds-availability requirements.
+    Many commenters focused on broader implications of instant payments 
+and cross-border transactions through correspondent banks rather than 
+specific topics related to use of intermediaries other than the Reserve 
+Banks in the FedNow Service. These comments addressed, among other 
+things, operational processes and procedures, technical specifications, 
+compliance frameworks, consumer protections, and fee structures. While 
+the Board values these comments, Regulation J governs funds transfers 
+through the FedNow Service and does not address operational or 
+technical specifications, business relationships between participants, 
+or the specifics of private-sector arrangements. As discussed in 
+greater detail in Section III.D, the Board considers these matters 
+important but believes that they are beyond the scope of the Proposal, 
+which was limited to removing Regulation J's restriction on the use of 
+intermediary banks. Therefore, the Board believes that such technical 
+implementation issues are most appropriately handled through channels 
+outside of Regulation J, as is the standard practice for new features 
+and functionalities of Reserve Bank services. If, in the future, newly 
+identified issues or risks emerge associated with the use of 
+intermediaries, the Board could consider additional changes to 
+Regulation J.
+
+III. Discussion
+
+A. Permitting Designation of Non-Reserve Bank Intermediary Banks
+
+    The Board proposed to amend section 210.45(b) of Regulation J to 
+enable a FedNow payment order to designate an intermediary bank other 
+than a Reserve Bank. The Board also proposed conforming amendments to 
+the commentary to section 210.45.
+Comments
+    One commenter expressed strong support for the amendment, noting 
+that allowing FedNow participants to use an intermediary bank other 
+than a Reserve Bank would better align the FedNow Service with other 
+funds-transfer systems like the Fedwire Funds Service. Other commenters 
+requested that the Board provide additional details related to the 
+selection and use of intermediaries by FedNow participants. For 
+example, commenters requested that the Board establish or clarify risk 
+management, supervisory, or other use-case expectations for 
+participants that use intermediaries. Several commenters requested that 
+the Board establish eligibility criteria for intermediaries. Another 
+commenter recommended that the Board (i) establish a public registry of 
+intermediaries and (ii) amend Regulation J to specify grounds for 
+denying and revoking an intermediary's registration status.
+    The Board did not receive any comments on the proposed amendments 
+to the commentary to section 210.45.
+Board Response
+    The Board acknowledges commenters' requests for clarity around 
+standards for intermediary banks. However, the Board does not believe 
+it is necessary to amend Regulation J in a manner that would further 
+define requirements or expectations for FedNow participants that use 
+intermediary banks or act as intermediary banks. Similarly, the Board 
+does not believe that it is necessary to establish a registry of 
+intermediary banks.
+    The Board's objective in removing the Regulation J restriction on 
+the use of intermediary banks is to support private-sector use cases 
+for the FedNow Service, particularly cross-border payment solutions 
+that would rely on correspondent banks. The Board does not believe this 
+change would create new material risks (such as money laundering, 
+sanctions evasion, or payment system integrity risks) because the 
+correspondent banking model available to FedNow participants would be 
+substantially similar to the correspondent banking model used today by 
+Fedwire Funds Service participants. Therefore, the Board believes that 
+additional requirements in Regulation J related to the use of 
+intermediary banks, including the establishment of an intermediary 
+registry, would unnecessarily limit the
+
+[[Page 79473]]
+
+potential use of the FedNow Service by participants.
+    Accordingly, the Board is adopting the amendments to section 
+210.45(b) and the commentary to section 210.45 as proposed.
+
+B. Reliance on Numbers Identifying Beneficiary and Intermediary Banks 
+(Section 210.42(a))
+
+    Currently, section 210.42(a) of Regulation J allows a Reserve Bank 
+executing a payment order over the FedNow Service to rely on a number 
+identifying the beneficiary's bank. The Board proposed to amend section 
+210.42(a) so that a Reserve Bank would also be permitted to rely on a 
+number identifying an intermediary bank. Specifically, a Reserve Bank 
+would be able to rely on the routing number of an intermediary bank in 
+a payment order, regardless of the bank name included in the payment 
+order. The proposed language mirrors the corresponding rules governing 
+the Fedwire Funds Service in subpart B of Regulation J and is 
+consistent with Article 4A of the Uniform Commercial Code (UCC).
+Comments
+    Several commenters expressed support for the proposed amendment, 
+noting that relying on bank-identifying numbers is (i) more efficient 
+than relying on names and (ii) consistent with UCC 4A and rules 
+governing the Fedwire Funds Service. However, one commenter suggested 
+that the Board provide supplementary guidance to clarify a Reserve 
+Bank's duty to detect inconsistencies between intermediary bank names 
+and routing transit numbers. This commenter stated that as FedNow 
+participants use additional intermediaries to facilitate cross-border 
+transactions, the Board should establish a standard for determining 
+whether a Reserve Bank has constructive knowledge of an inconsistency 
+between the intermediary bank name and the routing transit number.
+Board Response
+    The Board believes that the proposed amendments to section 
+210.42(a) of Regulation J provide sufficient clarity about a Reserve 
+Bank's duty to detect inconsistencies. Currently, when a Reserve Bank 
+sends a payment order to a FedNow participant that is acting as a 
+beneficiary's bank, section 210.42(a) allows the Reserve Bank to rely 
+on a number identifying the beneficiary's bank; section 210.42(a) also 
+clarifies that the Reserve Bank has no duty to detect any inconsistency 
+between the identifying number and name of the beneficiary's bank. The 
+proposed amendment mirrors the corresponding rules governing the 
+Fedwire Funds Service in subpart B and would simply apply this existing 
+standard when a Reserve Bank sends a payment order to a FedNow 
+participant that is acting as an intermediary bank rather than a 
+beneficiary's bank.\5\ Accordingly, the Board is adopting the 
+amendments to section 210.42(a) as proposed.
+---------------------------------------------------------------------------
+
+    \5\ The Board further notes that the proposed amendments to 
+section 210.42(a) mirror longstanding language in Subpart B that 
+allows a Reserve Bank to rely on a number identifying an 
+intermediary bank when the Reserve Bank executes a payment order 
+over the Fedwire Funds Service. 12 CFR 210.27.
+---------------------------------------------------------------------------
+
+C. Application of Regulation J's Funds-Availability Requirements
+
+1. Section 210.44(b)(1)
+    Under section 210.44(b)(1) of Regulation J, ``[a] beneficiary's 
+bank (other than a Federal Reserve Bank) that accepts a payment order 
+over the FedNow Service is obliged to pay the amount of the order to 
+the beneficiary of the order immediately after its acceptance of the 
+payment order, by crediting an account of the beneficiary in accordance 
+with section 4A-405(a) of Article 4A.''
+    The Board did not propose changes to section 210.44(b)(1). 
+Accordingly, under the Proposal, Regulation J's immediate funds-
+availability requirement would apply only to a funds transfer in which 
+a beneficiary's bank--not an intermediary bank--accepts a payment order 
+over the FedNow Service. For example, in an outbound cross-border funds 
+transfer, an intermediary bank (rather than the beneficiary's bank) 
+would accept an outbound payment order over the FedNow Service, and the 
+beneficiary's bank (which would be located outside the United States) 
+would not be obliged under Regulation J to make funds available 
+immediately to the beneficiary. Conversely, if an originator outside 
+the United States initiates a cross-border funds transfer in which the 
+beneficiary's bank accepts a payment order over the FedNow Service, 
+then the beneficiary's bank (which would be located in the United 
+States) would be obliged to make funds available immediately to the 
+beneficiary.
+Comments
+    The Board received several comments supporting the Proposal not to 
+amend section 210.44(b). The Board did not receive any comments 
+suggesting section 210.44(b) should be amended.
+    Several commenters, however, suggested that the Board provide 
+additional guidance on how payment-finality rules would apply when 
+payment obligations are satisfied in intermediated transactions. These 
+commenters generally sought confirmation that the FedNow Service's 
+real-time gross settlement finality would apply to the domestic leg of 
+a cross-border transaction regardless of whether the international leg 
+has been completed. Some commenters also recommended that the Board 
+establish a clear safe harbor prioritizing sanctions compliance over 
+funds availability both in Regulation J and Operating Circular 8.
+Board Response
+    As proposed, the Board is not making any changes to section 
+210.44(b)(1). Accordingly, Regulation J's immediate funds-availability 
+requirement will apply only to a beneficiary's bank--not an 
+intermediary bank--that accepts a payment order over the FedNow 
+Service.
+    In response to questions about payment finality, including whether 
+the domestic leg of a funds transfer will be final regardless of 
+whether the international leg is completed, the Board notes that 
+Subpart C of Regulation J incorporates Article 4A of the UCC. The Board 
+believes that Article 4A and the existing provisions of Subpart C 
+provide sufficient clarity to FedNow Service participants about payment 
+finality.\6\ The incorporation of UCC 4A is discussed in greater detail 
+below in section III.D.1.
+---------------------------------------------------------------------------
+
+    \6\ See UCC 4A-403 (establishing rules for determining when a 
+sender has paid a receiving bank); 12 CFR 210.46(a) (establishing 
+rules for determining when a Federal Reserve Bank has paid a FedNow 
+receiving bank); and the Board's commentary to section 210.46 
+(explaining that Reserve Banks typically pay a FedNow receiving bank 
+by crediting the receiving bank's settlement account, and noting 
+that ``[t]his credit is final and irrevocable when made and 
+constitutes final settlement under section 4A-403''). See also 12 
+CFR 210.31 (corresponding provisions governing the Fedwire Funds 
+Service) and the Board's related commentary.
+---------------------------------------------------------------------------
+
+    Regarding commenters' recommendation to establish a clear safe 
+harbor prioritizing sanctions compliance over funds availability, the 
+Board discusses compliance related comments in section III.D.4. As 
+discussed there, the Board notes that Regulation J and FedNow rules and 
+procedures already allow a FedNow participant to notify its Reserve 
+Bank that it requires additional time to determine whether to accept a 
+payment order before making funds available, including for compliance-
+related reasons. The Board further believes that depository 
+institutions have longstanding experience managing such
+
+[[Page 79474]]
+
+obligations in the context of their existing correspondent banking 
+arrangements under existing legal frameworks, which will not change as 
+a result of the Board's amendments to Regulation J.
+2. Section 210.44(b)(3)
+    The Board proposed a clarifying revision to section 210.44(b)(3) of 
+Regulation J in connection with the Proposal. Section 210.44(b)(3) 
+permits a beneficiary bank, where it has reasonable cause to believe 
+that the beneficiary is not entitled to or permitted to receive the 
+payment, to notify its Reserve Bank that it requires additional time to 
+determine whether to accept the payment order. The Board proposed to 
+amend section 210.44(b)(3) to clarify that the provision would apply 
+only to a beneficiary's bank (other than a Federal Reserve Bank) that 
+received a payment order over the FedNow Service. This proposed 
+revision was intended to clarify that a beneficiary's bank that is not 
+a FedNow participant has no obligation to provide such notice to a 
+Reserve Bank.
+    The Board did not receive any comments regarding the proposed 
+amendments to section 210.44. Accordingly, the Board is adopting the 
+amendments to section 210.44(b)(3) as proposed.
+    Several commenters requested additional guidance on cross-border 
+transactions, specifically regarding whether and when a beneficiary 
+bank that is a FedNow participant should notify a Reserve Bank that it 
+requires additional time to accept a cross-border payment order. These 
+comments are discussed further in Section III.D.
+
+D. Additional Topics Raised by Commenters
+
+1. Comments About Overall Legal Framework, Including the Application of 
+UCC Article 4A
+    Commenters requested additional guidance regarding the legal 
+framework for payments involving intermediary banks, focusing 
+particularly on cross-border payments. For example, some commenters 
+stated that the Board should establish a default liability and error-
+resolution framework for transfers using non-Reserve Bank 
+intermediaries. Multiple commenters also requested that the Board 
+clarify when, in a transfer that uses non-Reserve Bank intermediaries, 
+FedNow Service rules would apply or no longer apply.
+    Relatedly, a handful of commenters requested that the Board clarify 
+the interaction between the proposed amendments and Article 4A of the 
+UCC.\7\ These commenters generally sought clarification about how 
+specific UCC Article 4A provisions--such as those related to liability 
+and error-resolution, choice of law, and intermediary acceptance--would 
+apply to cross-border transactions over the FedNow Service. One 
+commenter asked the Board to clarify whether Regulation J is intended 
+to preempt UCC Article 4A, supplement Article 4A, or operate in 
+parallel with Article 4A.
+---------------------------------------------------------------------------
+
+    \7\ Article 4A, which has been adopted in all 50 states, 
+provides comprehensive rules governing the rights and 
+responsibilities of the parties to funds transfers.
+---------------------------------------------------------------------------
+
+    Some commenters that posed questions about UCC Article 4A compared 
+the Proposal to the rules applicable to the Fedwire Funds Service. 
+These commenters noted that there is sufficient clarity about the 
+application of UCC Article 4A to transactions over the Fedwire Funds 
+Service and called on the Board to provide the same clarity for the 
+FedNow Service. The commenters noted that the Fedwire Funds Service has 
+permitted payments involving non-Reserve Bank intermediary banks, 
+including for cross-border payments, for many years.
+    Finally, several commenters requested that the Board clarify that 
+financial institutions should honor instructions to use specific 
+payment rails.
+Board Response
+    The Board notes that Subpart C of Regulation J takes the same 
+approach to UCC Article 4A as Subpart B, which governs funds transfers 
+through the Fedwire Funds Service. Specifically, both Subparts 
+incorporate those provisions of UCC Article 4A that are not 
+inconsistent with the relevant subpart.\8\ In general, UCC Article 4A, 
+Subpart B, and the Reserve Banks' Operating Circulars provide 
+comprehensive rules that govern the obligations of Reserve Banks and 
+Fedwire Funds Service participants. Similarly, UCC Article 4A, Subpart 
+C, and the Reserve Banks' Operating Circulars provide comprehensive 
+rules that govern the obligations of Reserve Banks and FedNow 
+participants.\9\ Accordingly, the Board does not believe further 
+revisions to Subpart C are necessary to clarify the application of UCC 
+Article 4A to transactions over the FedNow Service.
+---------------------------------------------------------------------------
+
+    \8\ See 12 CFR 210.25(b); see 12 CFR 210.40(b).
+    \9\ Subpart C governs a funds transfer that is sent through the 
+FedNow Service even if a portion of the funds transfer is governed 
+by the Electronic Fund Transfer Act, but in the event of an 
+inconsistency between the provisions this subpart and the Electronic 
+Fund Transfer Act, the Electronic Fund Transfer Act shall prevail to 
+the extent of the inconsistency. 12 CFR 210.40(b)(4).
+---------------------------------------------------------------------------
+
+    The Board acknowledges that, when a funds transfer crosses into 
+another country, parties to the funds transfer may face complex 
+questions about the legal framework that applies to the international 
+leg of the funds transfer. The Board believes that depository 
+institutions have longstanding experience addressing such questions in 
+the context of their existing correspondent banking arrangements.
+    Finally, in response to commenters' requests that financial 
+institutions should be required to use the payment rail designated by 
+the sender, the Board notes that UCC Article 4A, as incorporated into 
+Subpart C, addresses these matters.\10\
+---------------------------------------------------------------------------
+
+    \10\ See, UCC 4A-302 (addressing obligations of a receiving bank 
+in execution of a payment order).
+---------------------------------------------------------------------------
+
+2. Requests That Receipt of Cross-Border Payments Be Optional on the 
+FedNow Service
+    The Board received several comments requesting that receipt of 
+cross-border payments be optional on the FedNow Service. Commenters 
+requesting this optionality raised concerns about operational 
+readiness, risk controls, and compliance frameworks. Several commenters 
+suggested that, if cross-border transactions were mandatory, 
+participants should be provided sufficient transition time to prepare. 
+Additionally, commenters requested that the Board implement a phased 
+approach to introducing any mandatory cross-border functionality on the 
+FedNow Service.
+Board Response
+    The Board notes that participation in cross-border transactions 
+will be optional initially: institutions that wish to send or receive 
+cross-border payments on the FedNow Service will need to enroll for 
+this functionality. The Reserve Banks are planning to provide FedNow 
+participants with the ability to identify those FedNow participants 
+that have enrolled to receive cross-border transactions.
+    The Reserve Banks intend for the cross-border service to remain 
+optional for an individual FedNow participant until at least 2028. If, 
+after that time, the Reserve Banks decide to make receipt of cross-
+border payments mandatory, the Reserve Banks would do so only after 
+engagement with FedNow participants and internal review and revision of 
+any relevant rules, procedures, or processes as necessary. 
+Additionally, the Board expects that, if the Reserve Banks intend to 
+make receipt of cross-border
+
+[[Page 79475]]
+
+payments mandatory under the FedNow Service, they would endeavor to 
+provide participants with at least twelve months' notice.
+3. Comments Concerning Liquidity Management
+    The Board received a few comments about liquidity management for 
+funds transfers involving multiple intermediaries. These commenters 
+generally emphasized the importance of the ability of FedNow 
+participants to effectively manage liquidity for cross-border payments, 
+particularly in a 24x7x365 environment.
+Board Response
+    The Board acknowledges these commenters' concerns and notes that 
+the Reserve Banks have recently taken steps to facilitate liquidity 
+management for FedNow participants by adjusting features of the FedNow 
+Service's liquidity management transfer (LMT) tool.\11\ Effective 
+October 2026, the Reserve Banks (i) increased the LMT transaction limit 
+from $10 million to $500 million and (ii) expanded LMT operating hours 
+to 24x7x365.\12\ The Board believes expanded LMT hours and a higher 
+transaction limit will afford FedNow participants more flexibility and 
+choice with respect to liquidity management arrangements in 
+intermediated transactions, including cross-border payments.
+---------------------------------------------------------------------------
+
+    \11\ Liquidity Management Transfer or LMT means a transfer 
+through the FedNow Service that is used to transfer funds between 
+Settlement Accounts or to and from an Excess Balance Account or a 
+joint account that backs a private sector instant payment system.
+    \12\ Prior to October 2026, LMT capability was available to 
+FedNow Service participants from 7 p.m. ET-7 a.m. ET on weekdays and 
+24 hours per day on weekends and Federal Reserve holidays. Current 
+operating hours are available at <a href="https://www.frbservices.org/resources/financial-services/fednow/operating-hours">https://www.frbservices.org/resources/financial-services/fednow/operating-hours</a>.
+---------------------------------------------------------------------------
+
+4. Comments Concerning Compliance Issues Related to Cross-Border 
+Payments
+    The Board received multiple comments related to compliance issues 
+for cross-border payments that use the FedNow Service.
+    Several commenters raised topics related to Bank Secrecy Act (BSA)/
+Anti-Money Laundering (AML) compliance. Commenters generally 
+underscored that cross-border payments over instant payment services 
+may pose operational and regulatory challenges. Specifically, 
+commenters expressed concern about the higher-risk nature of cross-
+border payments, particularly considering the speed of processing over 
+the FedNow Service and the immediate funds-availability requirement for 
+transactions in which a beneficiary's bank receives a payment order 
+over the FedNow Service. Some commenters raised concerns that 
+institutions are currently unable to perform necessary screening to 
+meet compliance obligations in real-time under the FedNow Service. 
+Relatedly, commenters stated that existing compliance infrastructure is 
+designed for legacy payment services, which were not designed for the 
+real-time nature of the FedNow Service. Some commenters further 
+requested modifications to certain time-based parameters within the 
+FedNow Service payment flow. These commenters argued that lengthening 
+certain time-based requirements would allow additional time for BSA/AML 
+and OFAC screening and avoid excessive use of the ``accept without 
+posting'' feature.\13\
+---------------------------------------------------------------------------
+
+    \13\ The feature permits a FedNow participant, pursuant to 
+section 214.44(b)(3), to notify its Reserve Bank that the 
+participant reasonably believes the beneficiary is not entitled to 
+or permitted to receive the payment and therefore the participant 
+requires additional time to determine whether to accept the payment 
+order.
+---------------------------------------------------------------------------
+
+    Commenters also requested guidance on when funds must be made 
+immediately available, what delays are permissible, and how Regulation 
+J, FedNow Service rules, and Office of Foreign Asset Control (OFAC) 
+obligations work together in a 24x7x365 environment. Some commenters 
+recommended that the Board establish a clear safe harbor prioritizing 
+sanctions compliance over funds availability both in Regulation J and 
+Operating Circular 8. Relatedly, commenters stated that the Board 
+should address how BSA/AML requirements, sanctions compliance, 
+liability, fraud controls, and other similar responsibilities are 
+divided among sending banks, intermediary banks, and receiving banks. 
+One commenter recommended that the Board coordinate with the Financial 
+Crimes Enforcement Network to confirm whether existing requirements 
+would be sufficient following finalization of the Proposal.
+    Finally, the Board received multiple comments related to consumer 
+compliance issues, including end-user disclosure requirements, fee 
+transparency, cost-based pricing, and transaction limits for cross-
+border payments on the FedNow Service. Commenters raised the need for 
+clear disclosures that distinguish between (i) instant settlement of 
+payment orders over the FedNow Service and (ii) subsequent legs of a 
+funds transfer that involve intermediary banks and may not settle on an 
+instant basis. Commenters stated that the Board should require pre-
+payment disclosure of all fees to ensure senders know the total amount 
+received by beneficiaries, implement cost-based fee structures with 
+equal access terms, and coordinate with the Consumer Financial 
+Protection Bureau (CFPB) to ensure regulatory alignment on disclosure 
+and remittance-transfer requirements. Commenters also requested that 
+the Board clarify whether cross-border transactions on the FedNow 
+Service constitute remittance transfers under Regulation E and make 
+appropriate adjustments based on that determination.
+Board Response
+    The Board acknowledges commenters' concerns related to compliance 
+issues for cross-border transactions on the FedNow Service. However, 
+such topics, including BSA/AML compliance and consumer obligations and 
+protections, are beyond the scope of Regulation J and are governed by 
+other applicable laws and regulations, which remain unchanged by this 
+final rule. The Board also notes that, until at least 2028, the opt-in 
+nature of cross-border functionality should mitigate commenters' 
+concerns related to many of these issues. Since participation is 
+voluntary, institutions will have the flexibility to opt in only after 
+determining that they have adequate compliance and operational 
+capabilities in place to handle cross-border payments.
+    Moreover, a FedNow participant that opts in to cross-border 
+functionality may continue to use the FedNow Service's ``accept without 
+posting'' feature as set forth in the FedNow Operating Circulars and 
+the FedNow Service Operating Procedures. Pursuant to section 
+210.44(b)(3) of Regulation J, this feature allows a FedNow participant 
+to notify its Reserve Bank that it requires additional time to 
+determine whether to accept the payment order, including for 
+compliance-related reasons.\14\ If, in the future, the Board or Reserve 
+Banks determine that additional requirements are necessary to address 
+newly identified issues or emerging risks
+
+[[Page 79476]]
+
+associated with the use of intermediaries, the Board would determine 
+whether such requirements require additional changes.
+---------------------------------------------------------------------------
+
+    \14\ Additionally, the Board notes that the immediate funds-
+availability requirement in section 210.44(b)(1) applies only when a 
+beneficiary's bank accepts a payment order over the FedNow Service, 
+not when an intermediary bank accepts an order for further 
+transmission in a cross-border transaction. Therefore, the 
+amendments should not impact intermediary banks' screening 
+processes. For beneficiary banks receiving cross-border transactions 
+that have reasonable cause to believe the beneficiary is not 
+entitled to or permitted to receive the payment, section 210.44(b) 
+permits them to notify their Reserve Bank that they will need 
+additional time to determine whether to accept the payment order.
+---------------------------------------------------------------------------
+
+5. Comments Concerning Credit Risk
+    Some commenters suggested that the Board provide additional 
+guidance about increased credit risk posed by non-Reserve Bank 
+intermediary banks. These commenters argued that originating 
+institutions face essentially no credit risk when a Reserve Bank is the 
+only intermediary bank but will face higher risk when private-sector 
+institutions act as intermediary banks. These commenters requested that 
+the Board address these credit risk issues and explain what risk 
+protections FedNow participants should have in place.
+Board Response
+    The Board does not believe it is necessary to provide additional 
+guidance about the credit risk associated with non-Reserve Bank 
+intermediary banks. In particular, the Board observes that comparable 
+risk already exists for intermediated payments that use the Fedwire 
+Funds Service. The Board further notes that depository institutions 
+have longstanding experience managing such risks in their correspondent 
+banking relationships and that the UCC includes provisions that are 
+relevant to such scenarios.\15\
+---------------------------------------------------------------------------
+
+    \15\ See UCC 4A-402.
+---------------------------------------------------------------------------
+
+6. Other Comments Related to Implementation of Intermediated Payments 
+Over the FedNow Service
+    Many commenters raised questions about operational and technical 
+features of the FedNow Service, including message specifications, 
+payment flows, exception handling, and fraud prevention. For example, 
+commenters requested various enhancements to support cross-border 
+functionality, improve data standards and interoperability, strengthen 
+fraud prevention capabilities, and ensure accessibility for smaller 
+financial institutions.
+Board Response
+    The Board believes that such matters are more appropriately 
+addressed through relevant Reserve Bank technical guidance. The Board 
+expects the Reserve Banks will provide additional information on the 
+implementation of specific use cases through existing channels, 
+including Operating Circulars and the FedNow Service Operating 
+Procedures. Thus, the Board does not intend to incorporate detailed 
+technical or operational specifications in Regulation J.
+
+IV. Competitive Impact Analysis
+
+    The Board conducts a competitive impact analysis when it considers 
+an operational or legal change to a new or existing Federal Reserve 
+service, if that change would have a direct and material adverse effect 
+on the ability of other service providers to compete effectively with 
+the Federal Reserve in providing similar services due to legal 
+differences or due to the Federal Reserve's dominant market position 
+deriving from such legal differences. All proposed operational or legal 
+changes having a substantial effect on payment system participants will 
+be subject to a competitive impact analysis, even if competitive 
+effects are not apparent on the face of the proposal. If such legal 
+differences exist, the Board will assess whether the same objectives 
+could be achieved by a modified proposal with less competitive impact 
+or, if not, whether the benefits of the proposal (such as contributing 
+to payment system efficiency or integrity or other Board objectives) 
+outweigh the materially adverse effect on competition.
+    In the Proposal, the Board stated that it did not believe the 
+proposed amendments would affect the competitive position of private-
+sector entities vis-[agrave]-vis the Reserve Banks. As the Board 
+explained, the amendments would not govern similar services provided by 
+private-sector providers and would not preclude private-sector 
+providers from facilitating cross-border payments.
+    The Board received two comments on its competitive impact analysis. 
+Both commenters agreed with the Board's assessment that the Proposal 
+would not have a direct and material adverse effect on the ability of 
+other service providers to compete with the Reserve Banks. One 
+commenter noted that the proposed amendments would not offer the 
+Reserve Banks new advantages but rather align the FedNow Service with 
+the Fedwire Funds Service. This commenter also suggested that the 
+proposed amendments would reduce barriers to entry for private sector 
+entities to compete with each other. The other commenter stated that 
+the Proposal would expand use cases for the FedNow Service and permit 
+the private sector to innovate and offer cross-border payments more 
+efficiently.
+    Accordingly, the Board concludes that the amendments to Regulation 
+J will not affect the competitive position of private-sector entities 
+vis-[agrave]-vis the Reserve Banks.
+
+V. Administrative Law Matters
+
+A. Paperwork Reduction Act
+
+    In accordance with the Paperwork Reduction Act (PRA) of 1995 (44 
+U.S.C. 3506; 5 CFR part 1320 Appendix A.1), the Board may not conduct 
+or sponsor, and a respondent is not required to respond to, an 
+information collection unless it displays a valid Office of Management 
+and Budget (OMB) control number. The Board reviewed the final rule 
+under the authority delegated to the Board by the OMB and determined 
+that it contains no collections of information under the PRA.\16\ 
+Accordingly, there is no paperwork burden associated with the rule.
+---------------------------------------------------------------------------
+
+    \16\ 12 U.S.C. 3502(3).
+---------------------------------------------------------------------------
+
+B. Regulatory Flexibility Act
+
+    The Regulatory Flexibility Act (RFA) generally requires that, in 
+connection with a final rulemaking, an agency prepare and make 
+available a final regulatory flexibility analysis describing the impact 
+of the final rule on small entities.\17\ However, a final regulatory 
+flexibility analysis is not required if the agency certifies that the 
+final rule will not have a significant economic impact on a substantial 
+number of small entities.
+---------------------------------------------------------------------------
+
+    \17\ 5 U.S.C. 601 et seq.
+---------------------------------------------------------------------------
+
+    For the reasons described below and under section 605(b) of the 
+RFA, the Board certifies that the final rule will not have a 
+significant economic impact on a substantial number of small entities 
+for purposes of the RFA.\18\
+---------------------------------------------------------------------------
+
+    \18\ 5 U.S.C. 605(b).
+---------------------------------------------------------------------------
+
+    In connection with the Proposal, the Board stated that it believed 
+the proposal would not have a significant economic impact on a 
+substantial number of small entities. Nevertheless, the Board published 
+and invited comment on an initial regulatory flexibility analysis of 
+the proposal. Several commenters requested the Board ensure smaller 
+institutions, including community banks and credit unions, can 
+effectively leverage intermediary models, and one commenter suggested 
+the Board provide a 12-month compliance window for smaller institutions 
+with assets of $850 million or less to reduce barriers to 
+participation. These comments did not explicitly address the Board's 
+initial regulatory flexibility analysis. Further, as discussed in 
+Section III.D.2, participation in cross-border transactions, the type 
+of intermediated transactions commenters were most focused on, will be 
+optional initially, and the Board anticipates that the Reserve Banks 
+will strive to provide
+
+[[Page 79477]]
+
+appropriate resources and support smaller entities' efficient use of 
+the FedNow Service.
+    The Board is finalizing, as proposed, the amendments to Part C of 
+Regulation J to allow FedNow Service participants to use intermediaries 
+other than Reserve Banks.
+    The Board has considered whether to conduct a final regulatory 
+flexibility analysis in connection with the final rule. This final rule 
+would apply to all depository institutions, member banks, and branches 
+and agencies of foreign banks that choose to participate in the FedNow 
+Service regardless of their size. The Board believes that the most 
+appropriate Small Business Administration (SBA) size standard to apply 
+in determining whether a member bank, depository institution, or branch 
+or agency of a foreign bank is a small entity is the SBA size standard 
+for ``commercial banking.'' Under this standard, an entity engaged in 
+commercial banking is considered a small entity if it has total assets 
+of $850 million or less.\19\ The Board estimates that, as of the end of 
+2025, there are approximately 7,000 depository institutions, member 
+banks, and branches and agencies of foreign banks that are small 
+entities.
+---------------------------------------------------------------------------
+
+    \19\ 13 CFR 121.201.
+---------------------------------------------------------------------------
+
+    The final rule does not make changes to any projected reporting, 
+recordkeeping, or other compliance requirements. Therefore, there are 
+no reporting, recordkeeping, or other compliance requirements from this 
+rule that impose a significant cost on small entities.
+    Participation in the FedNow Service is voluntary, and cross-border 
+payments, the main type of intermediated funds transfer expected over 
+the FedNow Service, will be optional initially. If a FedNow Service 
+participant chooses to process payments for a funds transfer through 
+the FedNow Service using an intermediary bank, other than a Reserve 
+Bank, it will have to identify the intermediary bank in the payment 
+order. The Board believes that depository institutions have 
+longstanding experience providing this information in the context of 
+intermediated funds transfers; it does not believe providing this 
+information will impose a significant cost or burden on FedNow Service 
+participants that elect to send intermediated payments. The Board 
+acknowledges that FedNow Service participants that choose to process 
+payments using an intermediary bank, other than a Reserve Bank, may 
+incur costs associated with operational, personnel, compliance, and 
+other costs in order to process intermediated payments, should they 
+choose to do so. These costs, however, are not a result of requirements 
+imposed by this rulemaking.
+    In light of the foregoing, the Board certifies that the final rule 
+does not have a significant economic impact on a substantial number of 
+small entities for purposes of the RFA.
+
+List of Subjects in 12 CFR Part 210
+
+    Banks, Banking, Federal Reserve System.
+
+    For the reasons set forth in the preamble, the Board is amending 12 
+CFR part 210 as follows:
+
+PART 210--COLLECTION OF CHECKS AND OTHER ITEMS BY FEDERAL RESERVE 
+BANKS AND FUNDS TRANSFERS THROUGH THE FEDWIRE FUNDS SERVICE AND THE 
+FEDNOW SERVICE (REGULATION J)
+
+0
+1. The authority citation for part 210 continues to read as follows:
+
+    Authority: 12 U.S.C. 248(i), (j), and 248-1, 342, 360, 464, 
+4001-4010, and 5001-5018.
+
+
+0
+2. Revise Sec.  210.42(a) to read as follows:
+
+
+Sec.  210.42  Reliance on identifying number.
+
+    (a) Reliance by a Federal Reserve Bank on number to identify an 
+intermediary bank or beneficiary's bank. A Federal Reserve Bank that 
+receives a payment order from a sender containing a number that 
+identifies the intermediary bank or beneficiary's bank may rely on the 
+number, even if it identifies a bank different from the bank identified 
+by name in the payment order, if the Federal Reserve Bank does not know 
+of such an inconsistency in identification. A Federal Reserve Bank has 
+no duty to detect any such inconsistency in identification.
+* * * * *
+
+0
+3. Amend Sec.  210.44 by revising the first sentence of paragraph 
+(b)(3) to read as follows:
+
+
+Sec.  210.44  Agreement of receiving bank.
+
+* * * * *
+    (b) * * *
+    (3) In circumstances where the beneficiary's bank (other than a 
+Federal Reserve Bank) that has received a payment order over the FedNow 
+Service has reasonable cause to believe that the beneficiary is not 
+entitled or permitted to receive payment, the beneficiary's bank may 
+notify its Federal Reserve Bank that it requires additional time to 
+determine whether to accept the payment order. * * *
+
+0
+4. Revise Sec.  210.45(b) to read as follows:
+
+
+Sec.  210.45  Payment orders.
+
+* * * * *
+    (b) Selection of an intermediary bank. For an interdistrict 
+transfer through the FedNow Service, a Federal Reserve Bank is 
+authorized and directed to execute a payment order through another 
+Federal Reserve Bank. A sender shall not send a payment order to a 
+Federal Reserve Bank that requires the Federal Reserve Bank to send a 
+payment order to an intermediary bank (other than a Federal Reserve 
+Bank) unless that intermediary bank is designated in the sender's 
+payment order. A sender shall not send to a Federal Reserve Bank a 
+payment order through the FedNow Service that instructs use by a 
+Federal Reserve Bank of a funds-transfer system or means of 
+transmission other than the FedNow Service, unless the Federal Reserve 
+Bank agrees with the sender in writing to follow such instructions.
+* * * * *
+
+0
+5. In Appendix A of Subpart C of part 210 under ``Section 210.45--
+Payment Orders'', revise paragraph (b)(2) to read as follows:
+
+Appendix A of Subpart C of Part 210--Commentary
+
+* * * * *
+
+Section 210.45--Payment Orders
+
+* * * * *
+    (b) * * *
+    (2) This section provides that in an interdistrict transfer, a 
+Federal Reserve Bank is authorized and directed to select another 
+Federal Reserve Bank as an intermediary bank. A sender may, however, 
+instruct a Federal Reserve Bank to use a particular intermediary 
+bank by designating that bank as the bank to be credited by that 
+Federal Reserve Bank (or the second Federal Reserve Bank in the case 
+of an interdistrict transfer) in its payment order, in which case 
+the Federal Reserve Bank will send the payment order to that bank if 
+that bank receives payment orders through the FedNow Service. A 
+sender may not instruct a Federal Reserve Bank to use its discretion 
+to select an intermediary bank other than a Federal Reserve Bank or 
+an intermediary bank designated by the sender. In addition, a sender 
+may not send a payment order through the FedNow Service that 
+instructs a Federal Reserve Bank to use a funds-transfer system or 
+means of transmission other than the FedNow Service, unless the 
+sender and the Federal Reserve Bank agree in writing to the use of 
+that funds-transfer system or means of transmission.
+* * * * *
+
+    By order of the Board of Governors of the Federal Reserve 
+System,
+Benjamin W. McDonough,
+Secretary of the Board.
+[FR Doc. 2026-24595 Filed 12-3-26; 8:45 am]
+BILLING CODE 6210-01-P
+
+
+</pre></body>
+</html>

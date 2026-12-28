@@ -1,0 +1,100 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 234 (Tuesday, December 8, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 234 (Tuesday, December 8, 2026)]
+[Rules and Regulations]
+[Page 80109]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-24887]
+
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF THE TREASURY
+
+Financial Crimes Enforcement Network
+
+31 CFR Part 1010
+
+
+Imposition of Special Measure Prohibiting Certain Transmittal of 
+Funds Involving MEXC Global; Extension of Effective Date
+
+AGENCY: Financial Crimes Enforcement Network (FinCEN), Treasury.
+
+ACTION: Order; extension of effective date.
+
+-----------------------------------------------------------------------
+
+SUMMARY: FinCEN is issuing notice of an order amending its November 
+2026 order prohibiting certain transmittals of funds involving MEXC 
+Global, a financial institution operating outside of the United States 
+determined to be of primary money laundering concern in connection with 
+Russian illicit finance. This order extends the effective date of the 
+prior order by 30 days, to January 9, 2027.
+
+DATES: The effective date of the order issued November 10, 2026, at 91 
+FR 72420, is extended to January 9, 2027.
+
+FOR FURTHER INFORMATION CONTACT: The FinCEN Resource Center at 
+<a href="http://www.fincen.gov/contact">www.fincen.gov/contact</a>.
+
+SUPPLEMENTARY INFORMATION:
+
+I. Summary of Order
+
+    On November 6, 2026, the U.S. Department of the Treasury's 
+Financial Crimes Enforcement Network (FinCEN) issued an order 
+identifying Seychelles-incorporated convertible virtual currency 
+exchanger MEXC Global, along with any subsidiaries, branches, and 
+offices of MEXC Global, and any successor entities, operating in any 
+jurisdiction outside of the United States (collectively, MEXC Global), 
+as being of primary money laundering concern in connection with Russian 
+illicit finance and prohibiting certain transmittals of funds involving 
+MEXC Global.\1\ The order was published November 10, 2026, with an 
+effective date of December 10, 2026.\2\
+---------------------------------------------------------------------------
+
+    \1\ Treasury, Press Release, Operation Economic Outcast Severs 
+MEXC Global's Access to the U.S. Financial System, (Nov. 6, 2026), 
+<a href="https://home.treasury.gov/news/press-releases/sb0685">https://home.treasury.gov/news/press-releases/sb0685</a>.
+    \2\ Imposition of Special Measure Prohibiting the Transmittal of 
+Funds Involving MEXC Global, 91 FR 72420 (Nov. 10, 2026).
+---------------------------------------------------------------------------
+
+    With this Order, FinCEN is extending the effective date for the 
+order an additional 30 days, from December 10, 2026, to January 9, 
+2027. A copy of this order will be published in the Federal Register. 
+To the extent that MEXC Global or other parties have information 
+relevant to this order, they may submit it to FinCEN at <a href="http://www.fincen.gov/contact">www.fincen.gov/contact</a>.
+
+II. Order
+
+A. Definitions
+
+1. November 6, 2026, Order
+    This order defines November 6, 2026, Order as the order published 
+in the Federal Register on November 10, 2026, prohibiting certain 
+transmittals of funds involving MEXC Global at 91 FR 72420.
+2. Meaning of Other Terms
+    All terms used but not otherwise defined herein shall have the 
+meaning set forth in 31 CFR Chapter X and 31 U.S.C. 5312.
+
+B. Amendment of Order
+
+    This order amends the November 6, 2026, Order by extending the 
+effective date of the action by 30 days, to January 9, 2027.
+    All other provisions of the November 6, 2026, Order remain 
+unchanged.
+
+    Dated: December 4, 2026.
+Jenna H. Casanova,
+Acting Director, Financial Crimes Enforcement Network.
+[FR Doc. 2026-24887 Filed 12-7-26; 8:45 am]
+BILLING CODE 4810-02-P
+
+
+</pre></body>
+</html>

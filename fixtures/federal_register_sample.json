@@ -1,0 +1,3277 @@
+[
+ {
+  "title": "Whistleblower Incentives and Protections",
+  "type": "Rule",
+  "abstract": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin Designation Act to voluntarily report such information in support of the U.S. government's efforts to safeguard the financial system from illicit use, promote national security, and combat money laundering, terrorist financing, proliferation financing, and related crimes. The final rule sets out the procedures for submitting information and requests for payment of an award by FinCEN, the process and criteria for FinCEN to adjudicate award applications, and certain protections afforded to applicable whistleblowers.",
+  "document_number": "2026-26205",
+  "publication_date": "2026-12-23",
+  "effective_on": "2027-01-22",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/23/2026-26205.txt",
+  "citation": "91 FR 85902",
+  "significant": false,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule."
+ },
+ {
+  "title": "Updates to Regulatory Thresholds",
+  "type": "Proposed Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (Board) is seeking comment on a proposed rule that would update certain non- statutory, fixed-dollar thresholds in its regulations for depository institutions and depository institution holding companies to account for past inflation and real economic growth, and provide for adjustments going forward. The Board also is proposing to raise certain thresholds to a specific dollar amount to align with related regulatory requirements and to be consistent with regulatory objectives. These adjustments are intended to preserve, in real terms, certain threshold levels in the Board's regulations and to prevent the unwarranted expansion of regulatory burden over time due to inflation and real economic growth.",
+  "document_number": "2026-25986",
+  "publication_date": "2026-12-22",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/22/2026-25986.txt",
+  "citation": "91 FR 84974",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "208",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "223",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "225",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "238",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "239",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "241",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "246",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "251",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "252",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "262",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1912"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold",
+  "type": "Rule",
+  "abstract": "The Consumer Financial Protection Bureau (Bureau) is amending official commentary interpreting requirements of the Bureau's Regulation C to reflect the asset-size exemption threshold for banks, savings associations, and credit unions based on the annual percentage change in the average of the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the 3.5 average percent increase in the CPI-W for the 12-month period ending November 2026, the exemption threshold is adjusted to $61 million from $59 million. Institutions with assets of $61 million or less as of December 31, 2026, are exempt from collecting data in 2027.",
+  "document_number": "2026-26085",
+  "publication_date": "2026-12-22",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/22/2026-26085.txt",
+  "citation": "91 FR 84472",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1003",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule; official interpretation."
+ },
+ {
+  "title": "Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold",
+  "type": "Rule",
+  "abstract": "The Consumer Financial Protection Bureau (Bureau) is amending the official commentary to its Regulation Z in order to make annual adjustments to the asset-size thresholds exempting certain creditors from the requirement to establish an escrow account for a higher-priced mortgage loan (HPML). The exemption threshold for creditors and their affiliates that regularly extended covered transactions secured by first liens is adjusted to $2.882 billion and the exemption threshold for certain insured depository institutions and insured credit unions with assets of $10 billion or less is adjusted to $12.921 billion.",
+  "document_number": "2026-26045",
+  "publication_date": "2026-12-22",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26045/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/22/2026-26045.txt",
+  "citation": "91 FR 84474",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1026",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule; official interpretation."
+ },
+ {
+  "title": "Regulation D: Reserve Requirements of Depository Institutions",
+  "type": "Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (\"Board\") has adopted final amendments to its Regulation D to revise the rate of interest paid on balances (\"IORB\") maintained at Federal Reserve Banks by or on behalf of eligible institutions. The final amendments specify that IORB is 4.15 percent, a 0.25 percentage point increase from its prior level. The amendment is intended to enhance the role of IORB in maintaining the federal funds rate in the target range established by the Federal Open Market Committee (\"FOMC\" or \"Committee\").",
+  "document_number": "2026-25722",
+  "publication_date": "2026-12-17",
+  "effective_on": "2026-12-17",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/17/2026-25722.txt",
+  "citation": "91 FR 83178",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "204",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1911"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Regulation A: Extensions of Credit by Federal Reserve Banks",
+  "type": "Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (\"Board\") has adopted final amendments to its Regulation A to reflect the Board's approval of an increase in the rate for primary credit at each Federal Reserve Bank. The secondary credit rate at each Reserve Bank automatically increased by formula as a result of the Board's primary credit rate action.",
+  "document_number": "2026-25721",
+  "publication_date": "2026-12-17",
+  "effective_on": "2026-12-17",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/17/2026-25721.txt",
+  "citation": "91 FR 83177",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "201",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. 1910"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+  "type": "Rule",
+  "abstract": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
+  "document_number": "2026-25361",
+  "publication_date": "2026-12-14",
+  "effective_on": "2027-01-18",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25361.txt",
+  "citation": "91 FR 82356",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "303",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "324",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "330",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "350",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule."
+ },
+ {
+  "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+  "type": "Rule",
+  "abstract": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X.",
+  "document_number": "2026-25387",
+  "publication_date": "2026-12-14",
+  "effective_on": "2027-03-01",
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25387.txt",
+  "citation": "91 FR 82558",
+  "significant": true,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1024",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. CFPB-2024-0024"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+  "type": "Rule",
+  "abstract": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act). The Bureau adjusts these amounts based on the annual percentage change of the Consumer Price Index (CPI) as of June 1, 2026. The Bureau is also making a non-substantive correction to a comment containing historical inflation adjustments in the official interpretations for Regulation Z to correct an error.",
+  "document_number": "2026-25165",
+  "publication_date": "2026-12-10",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25165.txt",
+  "citation": "91 FR 80837",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1026",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule; official interpretation."
+ },
+ {
+  "title": "Fair Credit Reporting Act Disclosures",
+  "type": "Rule",
+  "abstract": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year.",
+  "document_number": "2026-25161",
+  "publication_date": "2026-12-10",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25161.txt",
+  "citation": "91 FR 80835",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1022",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule; official interpretation."
+ },
+ {
+  "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
+  "type": "Rule",
+  "abstract": "FinCEN is issuing notice of an order amending its November 2026 order prohibiting certain transmittals of funds involving MEXC Global, a financial institution operating outside of the United States determined to be of primary money laundering concern in connection with Russian illicit finance. This order extends the effective date of the prior order by 30 days, to January 9, 2027.",
+  "document_number": "2026-24887",
+  "publication_date": "2026-12-08",
+  "effective_on": "2027-01-09",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/08/2026-24887.txt",
+  "citation": "91 FR 80109",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Order; extension of effective date."
+ },
+ {
+  "title": "Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J",
+  "type": "Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (Board) is publishing final amendments to subpart C of Regulation J. The amendments permit FedNow Service participants to use intermediary banks other than Reserve Banks to send funds transfers through the FedNow Service. The amendments align the FedNow Service with the Fedwire Funds Service and will support private-sector innovation by allowing FedNow participants to leverage additional intermediaries to support new use cases.",
+  "document_number": "2026-24595",
+  "publication_date": "2026-12-04",
+  "effective_on": "2027-01-04",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/04/2026-24595.txt",
+  "citation": "91 FR 79471",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "210",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1891"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that finds the United Arab Emirates-based branches of United Bank Limited (collectively, United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. On the basis of that finding, the NPRM proposes imposing a special measure to prohibit U.S. financial institutions from opening or maintaining a correspondent account for, or on behalf of, United Bank Limited UAE; require U.S. financial institutions to take reasonable steps not to process a transaction for the correspondent account in the United States of a foreign banking institution if such a transaction involves United Bank Limited UAE; and require U.S. financial institutions to apply special due diligence to foreign correspondent accounts that is reasonably designed to guard against the use of foreign correspondent accounts use to process transactions involving United Bank Limited UAE.",
+  "document_number": "2026-24633",
+  "publication_date": "2026-12-04",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/04/2026-24633.txt",
+  "citation": "91 FR 79594",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+  "type": "Rule",
+  "abstract": "The rule redesignates the OCC's regulations for establishing data standards to promote interoperability of financial regulatory data as required by the Financial Data Transparency Act of 2022 (FDTA). Specifically, this action redesignates the OCC's FDTA regulations to a new part of the Code of Federal Regulations and makes no changes to the existing regulatory text.",
+  "document_number": "2026-24423",
+  "publication_date": "2026-12-02",
+  "effective_on": "2027-01-04",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/02/2026-24423.txt",
+  "citation": "91 FR 77501",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "15",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "49",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2024-0012"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+  "type": "Rule",
+  "abstract": "The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for \"higher-risk mortgages,\" termed \"higher-priced mortgage loans\" or \"HPMLs\" in the agencies' regulations. The regulations provide that transactions of $25,000 or less are exempt from these requirements, adjusted annually based on any annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the CPI-W in effect as of June 1, 2026, the exemption threshold will increase from $34,200 to $35,500, effective January 1, 2027.",
+  "document_number": "2026-24344",
+  "publication_date": "2026-11-30",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   },
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   },
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24344.txt",
+  "citation": "91 FR 76955",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "34",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "226",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1026",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. OCC-2026-0760",
+   "Docket No. R-1905"
+  ],
+  "action": "Final rules and official interpretations."
+ },
+ {
+  "title": "Truth in Lending (Regulation Z)",
+  "type": "Rule",
+  "abstract": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the annual percentage increase in the CPI-W as of June 1, 2026, the exemption threshold will increase from $73,400 to $76,300 effective January 1, 2027. Because the Dodd- Frank Act also requires similar adjustments in the Consumer Leasing Act's threshold for exempt consumer leases, the Agencies are making similar amendments to each of their respective regulations implementing the Consumer Leasing Act elsewhere in the Rules section of this issue of the Federal Register.",
+  "document_number": "2026-24346",
+  "publication_date": "2026-11-30",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   },
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24346.txt",
+  "citation": "91 FR 76963",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "226",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1026",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1907"
+  ],
+  "action": "Final rules, official interpretations."
+ },
+ {
+  "title": "Consumer Leasing (Regulation M)",
+  "type": "Rule",
+  "abstract": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the annual percentage increase in the CPI-W as of June 1, 2026, the exemption threshold will increase from $73,400 to $76,300, effective January 1, 2027. Because the Dodd-Frank Act also requires similar adjustments in the Truth in Lending Act's threshold for exempt consumer credit transactions, the Agencies are making similar amendments to each of their respective regulations implementing the Truth in Lending Act elsewhere in the Rules section of this issue of the Federal Register.",
+  "document_number": "2026-24345",
+  "publication_date": "2026-11-30",
+  "effective_on": "2027-01-01",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   },
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24345.txt",
+  "citation": "91 FR 76959",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "213",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1013",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1906"
+  ],
+  "action": "Final rules and official interpretations."
+ },
+ {
+  "title": "Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period",
+  "type": "Proposed Rule",
+  "abstract": "The FDIC is extending the public comment period on the proposed rule \"Large-Bank Deposit Insurance Determination Modernization,\" which was published in the Federal Register on November 4, 2026. The FDIC is extending the public comment period from January 4, 2027, to February 3, 2027, to provide interested parties with additional time to analyze the proposal and prepare comments.",
+  "document_number": "2026-24242",
+  "publication_date": "2026-11-30",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/30/2026-24242.txt",
+  "citation": "91 FR 77014",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "314",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "360",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "370",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking; extension of comment period."
+ },
+ {
+  "title": "Notification of Inflation Adjustments for Civil Money Penalties",
+  "type": "Rule",
+  "abstract": "This document announces the Office of the Comptroller of the Currency's (OCC) maximum civil money penalties for 2026 as adjusted for inflation. The inflation adjustments are required to implement the Federal Civil Penalties Inflation Adjustment Act of 1990, as amended by the Federal Civil Penalties Inflation Adjustment Act Improvements Act of 2015.",
+  "document_number": "2026-23851",
+  "publication_date": "2026-11-24",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23851/notification-of-inflation-adjustments-for-civil-money-penalties",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/24/2026-23851.txt",
+  "citation": "91 FR 75747",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "19",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notification of monetary penalties 2026."
+ },
+ {
+  "title": "Custodial Deposits: Implementing the 21st Century ROAD to Housing Act",
+  "type": "Proposed Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) invites public comment on a proposed rule that would amend the brokered deposit regulations to implement section 901 of the 21st Century ROAD to Housing Act related to custodial deposits.",
+  "document_number": "2026-23669",
+  "publication_date": "2026-11-20",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/20/2026-23669/custodial-deposits-implementing-the-21st-century-road-to-housing-act",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/20/2026-23669.txt",
+  "citation": "91 FR 75234",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "303",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Customer Due Diligence Requirements for Covered Financial Institutions",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is issuing this proposed rule to strengthen customer due diligence requirements under the Customer Due Diligence Rule consistent with the policy goals of, and as directed by, Executive Order 14406, Restoring Integrity to America's Financial System. Specifically, the proposal ensures financial institutions covered by the Customer Due Diligence Rule collect sufficient information to verify the identities of beneficial owners of legal entity customers and maintain the authority, where warranted, to obtain additional information, including information relevant to whether the beneficial owners of legal entity customers possess lawful immigration status and employment authorization in the United States when such information is relevant to assessing risks.",
+  "document_number": "2026-23614",
+  "publication_date": "2026-11-19",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23614.txt",
+  "citation": "91 FR 74514",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Proposed rule."
+ },
+ {
+  "title": "Reserve Requirements of Depository Institutions",
+  "type": "Rule",
+  "abstract": "The Board is amending Regulation D, Reserve Requirements of Depository Institutions, to reflect the annual indexing of the reserve requirement exemption amount and the low reserve tranche for 2027. The annual indexation of these amounts is required notwithstanding the Board's action in March 2020 of setting all reserve requirement ratios to zero. The reserve requirement exemption amount for 2027 will remain $39.2 million, unchanged from 2026, consistent with the Federal Reserve Act (the \"Act\"). The Board is amending Regulation D to set the amount of the low reserve tranche at $688.5 million (increased from $674.1 million in 2026). The adjustment to the low reserve tranche is derived using a statutory formula specified in the Act. The annual indexation of the reserve requirement exemption amount and low reserve tranche is required by statute but will not affect depository institutions' reserve requirements, which will remain zero.",
+  "document_number": "2026-23453",
+  "publication_date": "2026-11-18",
+  "effective_on": "2026-12-18",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23453/reserve-requirements-of-depository-institutions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/18/2026-23453.txt",
+  "citation": "91 FR 74069",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "204",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulation D",
+   "Docket No. R-1904"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Federal Reserve Bank Capital Stock",
+  "type": "Rule",
+  "abstract": "The Board of Governors (Board) is publishing a final rule that applies an inflation adjustment to the threshold for total consolidated assets in Regulation I. Federal Reserve Bank (Reserve Bank) stockholders that have total consolidated assets above the threshold receive a different dividend rate on their Reserve Bank stock than stockholders with total consolidated assets at or below the threshold. The Federal Reserve Act requires that the Board annually adjust the total consolidated asset threshold to reflect the change in the Gross Domestic Product Price Index, published by the Bureau of Economic Analysis (BEA). Based on the change in the Gross Domestic Product Price Index as of September 30, 2026, the total consolidated asset threshold will be $13,712,000,000 through December 31, 2027.",
+  "document_number": "2026-23060",
+  "publication_date": "2026-11-12",
+  "effective_on": "2026-12-14",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23060/federal-reserve-bank-capital-stock",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/12/2026-23060.txt",
+  "citation": "91 FR 72769",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "209",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulation I",
+   "Docket No. R-1903"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global",
+  "type": "Rule",
+  "abstract": "FinCEN is issuing notice of an order, pursuant to section 9714(a) of the Combating Russian Money Laundering Act (Pub. L. 116- 283), as amended by section 6106(b) of the National Defense Authorization Act for Fiscal Year 2022 (Pub. L. 117-81), finding that MEXC Global--including any of its subsidiaries, branches, and offices, as well as any successor entities, operating in any jurisdiction outside of the United States--is a financial institution operating outside of the United States of primary money laundering concern in connection with Russian illicit finance and prohibiting certain transmittals of funds involving MEXC Global.",
+  "document_number": "2026-22962",
+  "publication_date": "2026-11-10",
+  "effective_on": "2026-12-10",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22962.txt",
+  "citation": "91 FR 72420",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Order."
+ },
+ {
+  "title": "Threshold for the Requirement To Collect, Retain, and Transmit Information on Funds Transfers and Transmittals of Funds That Begin or End Outside the United States, and Clarification of the Requirement To Collect, Retain, and Transmit Information on Transactions Involving Convertible Virtual Currencies and Digital Assets With Legal Tender Status; Withdrawal",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN and the Board (collectively, the \"Agencies\") are withdrawing the joint notice of proposed rulemaking (NPRM) published on October 27, 2020, that proposed modifying the threshold in the Agencies' rules implementing the Bank Secrecy Act (BSA) requiring financial institutions to collect and retain information on certain funds transfers and transmittals of funds. The NPRM would have reduced this threshold from $3,000 to $250 for funds transfers and transmittals of funds that begin or end outside the United States. FinCEN additionally proposed reducing from $3,000 to $250 the threshold in FinCEN's rule requiring financial institutions to transmit to other financial institutions in the payment chain information on funds transfers and transmittals of funds that begin or end outside the United States. The NPRM also would have clarified the meaning of \"money\" as used in the Agencies' rules to specify that the rules apply to domestic and cross-border transactions involving convertible virtual currency (CVC) and digital assets that have legal tender status to a recipient. The Agencies will not take further action on this NPRM.",
+  "document_number": "2026-22809",
+  "publication_date": "2026-11-09",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-the-requirement-to-collect-retain-and-transmit-information-on-funds-transfers-and",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/09/2026-22809.txt",
+  "citation": "91 FR 70824",
+  "significant": true,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1020",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Proposed rule; withdrawal."
+ },
+ {
+  "title": "Large-Bank Deposit Insurance Determination Modernization",
+  "type": "Proposed Rule",
+  "abstract": "The FDIC is seeking comment on a proposal that would: remove the regulation regarding recordkeeping for timely deposit insurance determination; revise the regulation regarding large-bank deposit insurance determination modernization to modify the requirements that, following rescission of the preceding regulation, would generally apply to institutions currently subject to the preceding regulation, with certain modifications, and clarify its requirements to better align the burdens of the rule with the benefits; and revise the regulation regarding indexing of specified regulatory thresholds to index the thresholds to inflation in the regulation regarding large-bank deposit insurance determination modernization.",
+  "document_number": "2026-22495",
+  "publication_date": "2026-11-04",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/11/04/2026-22495/large-bank-deposit-insurance-determination-modernization",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/11/04/2026-22495.txt",
+  "citation": "91 FR 69642",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "314",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "360",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "370",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking and request for comment."
+ },
+ {
+  "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+  "type": "Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC) is issuing regulations implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act regarding the issuance of payment stablecoins and certain related activities by entities subject to the OCC's jurisdiction.",
+  "document_number": "2026-21706",
+  "publication_date": "2026-10-23",
+  "effective_on": "2027-01-18",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/23/2026-21706.txt",
+  "citation": "91 FR 67000",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "3",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "6",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "8",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "15",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "19",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2025-0372"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Extensions of Credit to Insiders",
+  "type": "Proposed Rule",
+  "abstract": "The FDIC is extending the public comment period on the proposed rule \"Extensions of Credit to Insiders,\" which was published in the Federal Register on August 6, 2026. The FDIC is extending the public comment period from October 5, 2026, to November 4, 2026, to provide interested parties with additional time to analyze the proposal and prepare comments.",
+  "document_number": "2026-20735",
+  "publication_date": "2026-10-09",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20735/extensions-of-credit-to-insiders",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/09/2026-20735.txt",
+  "citation": "91 FR 64629",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking; extension of comment period."
+ },
+ {
+  "title": "Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks: Bank Holding Companies",
+  "type": "Proposed Rule",
+  "abstract": "On August 4, 2026, the Board of Governors of the Federal Reserve System (Board) published in the Federal Register a proposal that would update Regulation O, the Board's rule governing loans by member banks to their insiders and insiders of their affiliates. The proposal provided for a comment period ending on October 5, 2026. The Board is extending the comment period for 30 days, until November 4, 2026.",
+  "document_number": "2026-20509",
+  "publication_date": "2026-10-07",
+  "effective_on": "2026-08-04",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20509/loans-to-executive-officers-directors-and-principal-shareholders-of-member-banks-bank-holding",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/07/2026-20509.txt",
+  "citation": "91 FR 64121",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "215",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulation O",
+   "Docket No. R-1896"
+  ],
+  "action": "Notice of proposed rulemaking; extension of comment period."
+ },
+ {
+  "title": "Requirements for Certain Transactions Involving Convertible Virtual Currency or Digital Assets; Withdrawal",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is withdrawing a notice of proposed rulemaking (NPRM) that proposed requiring banks and money service businesses (MSBs) to submit reports, keep records, and verify the identity of customers in relation to transactions involving convertible virtual currency (CVC) or digital assets with legal tender status (LTDA) held in unhosted wallets or in wallets hosted in a jurisdiction identified by FinCEN. FinCEN will not take any further action on this NPRM.",
+  "document_number": "2026-20430",
+  "publication_date": "2026-10-06",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20430/requirements-for-certain-transactions-involving-convertible-virtual-currency-or-digital-assets",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/06/2026-20430.txt",
+  "citation": "91 FR 63514",
+  "significant": true,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1020",
+    "title": 31
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1022",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Proposed rule; withdrawal."
+ },
+ {
+  "title": "Proposal of Special Measure Regarding Convertible Virtual Currency Mixing, as a Class of Transactions of Primary Money Laundering Concern; Withdrawal",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is withdrawing its finding and proposed rulemaking, pursuant to section 311 of the USA PATRIOT Act, that international Convertible Virtual Currency (CVC) mixing is a class of transactions of primary money laundering concern and that a special measure requiring enhanced recordkeeping and reporting requirements should be imposed regarding this class of transactions.",
+  "document_number": "2026-20429",
+  "publication_date": "2026-10-06",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20429/proposal-of-special-measure-regarding-convertible-virtual-currency-mixing-as-a-class-of-transactions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/06/2026-20429.txt",
+  "citation": "91 FR 63513",
+  "significant": true,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Withdrawal of finding and notice of proposed rulemaking."
+ },
+ {
+  "title": "Proposal of Special Measure Prohibiting the Transmittal of Funds Regarding Transactions Involving the A7 Network's Sub-Agents",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is issuing a finding and notice of proposed rulemaking, pursuant to section 9714(a) of the Combating Russian Money Laundering Act (Public Law 116-283), as amended by section 6106(b) of the National Defense Authorization Act for Fiscal Year 2022 (Public Law 117-81), finding transactions involving any company operating outside of the United States that is controlled by the A7 Network, a sanctions evasion and money laundering service with ties to Russia, leveraged by a wide range of illicit actors, including Iran and its terrorist proxies, to be a class of transactions of primary money laundering concern in connection with Russian illicit finance and proposing the imposition of a prohibition on certain transmittals of funds, by any covered financial institution, involving that class of transactions.",
+  "document_number": "2026-20371",
+  "publication_date": "2026-10-05",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20371/proposal-of-special-measure-prohibiting-the-transmittal-of-funds-regarding-transactions-involving",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/05/2026-20371.txt",
+  "citation": "91 FR 63208",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Enhanced Transparency and Public Accountability of the Supervisory Stress Test Models and Scenarios; Modifications to the Capital Planning and Stress Capital Buffer Requirement Rule, Enhanced Prudential Standards Rule, and Regulation LL",
+  "type": "Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (Board) has adopted final amendments to Regulations Y, LL, and YY to enhance the transparency and public accountability of the Board's stress testing framework. The Board is also finalizing amendments to the Policy Statement on the Scenario Design Framework for Stress Testing and the Stress Testing Policy Statement. The Board is also announcing that it is finalizing models for the 2027 stress test and proposing for public input additional changes to the stress test models for the 2027 stress test. Finally, the Board is finalizing changes to the stress test data collection (FR Y-14A/Q/M).",
+  "document_number": "2026-20247",
+  "publication_date": "2026-10-02",
+  "effective_on": "2026-11-02",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20247/enhanced-transparency-and-public-accountability-of-the-supervisory-stress-test-models-and-scenarios",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20247.txt",
+  "citation": "91 FR 62870",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "225",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "238",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "252",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulations Y, LL, and YY",
+   "Docket No R-1873"
+  ],
+  "action": "Final rule; amendments to policy statements."
+ },
+ {
+  "title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+  "type": "Rule",
+  "abstract": "The Board is adopting a final rule to amend the calculation of the Board's stress capital buffer requirement applicable to certain large bank holding companies, savings and loan holding companies, U.S. intermediate holding companies of foreign banking organizations, and nonbank financial companies supervised by the Board to reduce the volatility of the stress capital buffer requirement. The final rule uses the average of the maximum common equity tier 1 capital ratio declines projected in each of the Board's prior two annual supervisory stress tests to inform a firm's stress capital buffer requirement. The final rule also extends the annual effective date of the stress capital buffer requirement by one quarter, to January 1, to provide additional time for firms to comply with the requirement. In addition, the Board is adopting changes to the FR Y-14A/Q/M reports to collect additional net income data that would improve the accuracy of the stress capital buffer requirement calculation. The final rule also amends the Stress Testing Policy Statement to remove the phase-in of highly material supervisory model changes.",
+  "document_number": "2026-20246",
+  "publication_date": "2026-10-02",
+  "effective_on": "2026-12-01",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20246/modifications-to-the-capital-plan-rule-and-stress-capital-buffer-requirement",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20246.txt",
+  "citation": "91 FR 62636",
+  "significant": false,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "225",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "238",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "252",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulations Y, LL, and YY",
+   "Docket No. R-1866"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Regulation D: Reserve Requirements of Depository Institutions",
+  "type": "Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (\"Board\") has adopted final amendments to its Regulation D to revise the rate of interest paid on balances (\"IORB\") maintained at Federal Reserve Banks by or on behalf of eligible institutions. The final amendments specify that IORB is 3.90 percent, a 0.25 percentage point increase from its prior level. The amendment is intended to enhance the role of IORB in maintaining the federal funds rate in the target range established by the Federal Open Market Committee (\"FOMC\" or \"Committee\").",
+  "document_number": "2026-20037",
+  "publication_date": "2026-09-30",
+  "effective_on": "2026-09-30",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20037/regulation-d-reserve-requirements-of-depository-institutions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/30/2026-20037.txt",
+  "citation": "91 FR 61687",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "204",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1902"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Regulation A: Extensions of Credit by Federal Reserve Banks",
+  "type": "Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (\"Board\") has adopted final amendments to its Regulation A to reflect the Board's approval of an increase in the rate for primary credit at each Federal Reserve Bank. The secondary credit rate at each Reserve Bank automatically increased by formula as a result of the Board's primary credit rate action.",
+  "document_number": "2026-20036",
+  "publication_date": "2026-09-30",
+  "effective_on": "2026-09-30",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20036/regulation-a-extensions-of-credit-by-federal-reserve-banks",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/30/2026-20036.txt",
+  "citation": "91 FR 61686",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "201",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1901"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins",
+  "type": "Proposed Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (Board) proposes to issue regulations that would establish procedures to be followed by an insured State member bank that seeks to obtain Board approval for a subsidiary to issue payment stablecoins pursuant to the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
+  "document_number": "2026-19899",
+  "publication_date": "2026-09-29",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/29/2026-19899.txt",
+  "citation": "91 FR 61346",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "247",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "262",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1900"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act",
+  "type": "Proposed Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (Board) proposes to issue regulations to implement the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act) with respect to Board-supervised permitted payment stablecoin issuers (PPSIs) and certain other entities that are subject to the Board's jurisdiction. In addition, the Board proposes to issue regulations to implement the prohibition on tying in section 4(a)(8) of the GENIUS Act, which is applicable generally to all PPSIs.",
+  "document_number": "2026-19860",
+  "publication_date": "2026-09-29",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/29/2026-19860.txt",
+  "citation": "91 FR 61580",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "208",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "211",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "217",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "225",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "247",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "263",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1899"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Unsafe or Unsound Practices, Matters Requiring Attention; Correction",
+  "type": "Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) published a final rule in the Federal Register of September 1, 2026, to define the term \"unsafe or unsound practice\" for purposes of section 8 of the Federal Deposit Insurance Act and to revise the supervisory framework for the issuance of matters requiring attention and other supervisory communications. The document contained an incorrect agency docket number for the OCC.",
+  "document_number": "2026-19312",
+  "publication_date": "2026-09-22",
+  "effective_on": "2026-11-02",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   },
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19312/unsafe-or-unsound-practices-matters-requiring-attention-correction",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/22/2026-19312.txt",
+  "citation": "91 FR 59987",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "4",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "305",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2025-0174"
+  ],
+  "action": "Final rule; correction."
+ },
+ {
+  "title": "State Bank Parity",
+  "type": "Proposed Rule",
+  "abstract": "The FDIC is proposing amendments to its regulations to recognize parity between out-of-State State banks and national banks concerning the application of host State laws when State banks provide services outside of their chartering State. Under the proposed rule, when host State laws do not apply to a national bank, those laws would similarly not apply to an out-of-State State bank providing services in the host State with or without a branch. Specifically, the amendments would provide that, for purposes of section 24(j) of the Federal Deposit Insurance Act, the laws of a host State apply to any branch in the host State of, or any services provided in the host State by, an out-of-State State bank to the same extent such State laws apply to a branch in the host State of, or any services provided in the host State by, an out-of-State national bank.",
+  "document_number": "2026-19310",
+  "publication_date": "2026-09-22",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19310/state-bank-parity",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/22/2026-19310.txt",
+  "citation": "91 FR 60018",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "331",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Merger Transactions",
+  "type": "Proposed Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) is inviting comment on a proposed rule that would fundamentally reform important aspects of the FDIC's approach to processing and evaluating merger transactions subject to the Bank Merger Act (BMA). Notable reforms under the proposed rule would include: accounting for credit unions and centrally booked deposits in the initial competitive effects analysis; establishing a letter filing process with \"deemed approval\" for \"de minimis merger transactions;\" tailoring other merger filing requirements to reduce burden and processing times based on the size and risk profile of a merger transaction and the attributes of the acquiring and resulting institution; limiting and clarifying the FDIC's discretion to remove a filing from expedited processing; and codifying the FDIC's reformed approach to evaluating the statutory factors under the BMA. Collectively, the revisions under the proposed rule would improve the speed, certainty, and predictability of the FDIC's bank merger framework in a manner consistent with the BMA. In addition, the proposed rule would modernize the framework to better reflect the competitive environment of the U.S. banking industry, including by tailoring it to reflect the full range of merger transactions subject to FDIC review along with reforming or eliminating outdated provisions.",
+  "document_number": "2026-19308",
+  "publication_date": "2026-09-22",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19308/merger-transactions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/22/2026-19308.txt",
+  "citation": "91 FR 60196",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "303",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "314",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "333",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Expanded Examination Cycle for Certain Small Insured Depository Institutions and U.S. Branches and Agencies of Foreign Banks",
+  "type": "Rule",
+  "abstract": "The OCC, Board, and FDIC (collectively, the Agencies) are jointly issuing and requesting public comment on an interim final rule to implement section 903 of the 21st Century ROAD to Housing Act. The interim final rule raises the asset threshold for certain supervised institutions with less than $6 billion in total assets to qualify for an 18-month on-site examination cycle. The interim final rule also makes parallel changes to the Agencies' regulations governing the on- site examination cycle for U.S. branches and agencies of foreign banks, consistent with the International Banking Act of 1978 (IBA).",
+  "document_number": "2026-18766",
+  "publication_date": "2026-09-14",
+  "effective_on": "2026-09-14",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   },
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   },
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/14/2026-18766/expanded-examination-cycle-for-certain-small-insured-depository-institutions-and-us-branches-and",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/14/2026-18766.txt",
+  "citation": "91 FR 58009",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "4",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "208",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "211",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "347",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2026-0761",
+   "Docket No. R-1898"
+  ],
+  "action": "Joint interim final rule and request for comments."
+ },
+ {
+  "title": "Geographic Targeting Order Imposing Recordkeeping and Reporting Requirements on Certain Money Services Businesses Along the Southwest Border",
+  "type": "Rule",
+  "abstract": "FinCEN is issuing this Geographic Targeting Order, requiring certain money services businesses along the southwest border of the United States to report and retain records of transactions in currency of $1,000 or more, but not more than $10,000, and to verify the identity of persons presenting such transactions.",
+  "document_number": "2026-18194",
+  "publication_date": "2026-09-04",
+  "effective_on": "2026-09-03",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/04/2026-18194/geographic-targeting-order-imposing-recordkeeping-and-reporting-requirements-on-certain-money",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/04/2026-18194.txt",
+  "citation": "91 FR 56776",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Order."
+ },
+ {
+  "title": "Unsafe or Unsound Practices, Matters Requiring Attention",
+  "type": "Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) are adopting a final rule to define the term \"unsafe or unsound practice\" for purposes of section 8 of the Federal Deposit Insurance Act and to revise the supervisory framework for the issuance of matters requiring attention and other supervisory communications.",
+  "document_number": "2026-17823",
+  "publication_date": "2026-09-01",
+  "effective_on": "2026-11-02",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   },
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17823/unsafe-or-unsound-practices-matters-requiring-attention",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/01/2026-17823.txt",
+  "citation": "91 FR 56004",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "4",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "305",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2026-0174"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Violations of Laws or Regulations",
+  "type": "Proposed Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC) proposes to revise the supervisory framework for the issuance of matters requiring attention (MRAs) in response to violations of laws or regulations and for addressing violations for which the OCC does not take an enforcement action or issue an MRA.",
+  "document_number": "2026-17822",
+  "publication_date": "2026-09-01",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17822/violations-of-laws-or-regulations",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/01/2026-17822.txt",
+  "citation": "91 FR 56074",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "4",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2026-0529"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Reciprocal Deposits: Implementing the 21st Century ROAD to Housing Act",
+  "type": "Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) is amending its brokered deposit regulations to conform with recent changes to section 29 of the Federal Deposit Insurance Act made by section 902 of the 21st Century ROAD to Housing Act related to reciprocal deposits, which took effect on July 11, 2026. The FDIC is also providing certain clarifications regarding the reciprocal deposit framework to facilitate and simplify compliance. The FDIC invites public comment on this interim final rule.",
+  "document_number": "2026-17865",
+  "publication_date": "2026-09-01",
+  "effective_on": "2026-09-01",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17865/reciprocal-deposits-implementing-the-21st-century-road-to-housing-act",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/01/2026-17865.txt",
+  "citation": "91 FR 56022",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Interim final rule and request for comment."
+ },
+ {
+  "title": "Proposal of Special Measure Regarding Banque Misr UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is issuing a notice of proposed rulemaking, pursuant to section 311 of the USA PATRIOT Act, that finds the five United Arab Emirates-based branches of Banque Misr (collectively, Banque Misr UAE) to be of primary money laundering concern and proposes imposing a special measure to: prohibit U.S. financial institutions from opening or maintaining a correspondent account for, or on behalf of, Banque Misr UAE; require U.S. financial institutions to take reasonable steps not to process a transaction for the correspondent account in the United States of a foreign banking institution if such a transaction involves Banque Misr UAE; and require U.S. financial institutions to apply special due diligence to their foreign correspondent accounts that are reasonably designed to guard against their use to process transactions involving Banque Misr UAE.",
+  "document_number": "2026-17871",
+  "publication_date": "2026-09-01",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17871/proposal-of-special-measure-regarding-banque-misr-uae-as-a-financial-institution-operating-outside",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/09/01/2026-17871.txt",
+  "citation": "91 FR 56085",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Disclosure of Information; Extension of Comment Period",
+  "type": "Proposed Rule",
+  "abstract": "The FDIC is extending the public comment period on the proposed rule \"Disclosure of Information,\" which was published in the Federal Register on June 30, 2026. FDIC is extending the public comment period from August 31, 2026, to October 5, 2026, to provide interested parties with additional time to analyze the proposal and prepare comments.",
+  "document_number": "2026-17649",
+  "publication_date": "2026-08-28",
+  "effective_on": "2026-06-30",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/28/2026-17649/disclosure-of-information-extension-of-comment-period",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/28/2026-17649.txt",
+  "citation": "91 FR 55501",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "303",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "306",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "309",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "327",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking; extension of comment period."
+ },
+ {
+  "title": "Beneficial Ownership Information Reporting Requirement Revision",
+  "type": "Rule",
+  "abstract": "FinCEN is issuing this final rule to adopt as final and with certain limited changes the interim final rule issued on March 26, 2025, which narrowed beneficial ownership information (BOI) reporting requirements under FinCEN's regulations implementing the Corporate Transparency Act (CTA). In particular, this final rule not only continues to exempt reporting companies from having to report the BOI of U.S. person beneficial owners and U.S. person beneficial owners from having to provide BOI to reporting companies; it also exempts reporting companies from having to submit information about their U.S. person company applicants to FinCEN and exempts U.S. person company applicants from any obligation to provide their information. In addition, the final rule exempts all U.S. persons from the requirement to update information already provided to FinCEN in connection with obtaining a FinCEN identifier (FinCEN ID).",
+  "document_number": "2026-16576",
+  "publication_date": "2026-08-14",
+  "effective_on": "2026-08-14",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/14/2026-16576/beneficial-ownership-information-reporting-requirement-revision",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/14/2026-16576.txt",
+  "citation": "91 FR 52508",
+  "significant": true,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Final rule."
+ },
+ {
+  "title": "Community Reinvestment Act Regulations",
+  "type": "Proposed Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) are proposing to amend their Community Reinvestment Act rules by making certain substantive, technical, and process-oriented changes to refocus on the statutory objective of encouraging banks to meet the credit needs of their communities; to better ensure that community development grants reach the communities they are intended to benefit; to reduce unnecessary burden, particularly for community banks; and to provide greater clarity for how to obtain CRA consideration. The OCC and the FDIC are also proposing certain technical changes to their rules implementing the Community Reinvestment Act sunshine requirements of the Federal Deposit Insurance Act. In addition, the OCC is proposing similar technical changes to its Public Welfare Investments rule and its Rules, Policies, and Procedures for Corporate Activities.",
+  "document_number": "2026-16454",
+  "publication_date": "2026-08-12",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   },
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/12/2026-16454/community-reinvestment-act-regulations",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/12/2026-16454.txt",
+  "citation": "91 FR 52114",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "5",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "24",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "25",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "35",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "345",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "346",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2026-0694"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Geographic Targeting Order Imposing Recordkeeping and Reporting Requirements on Certain Financial Institutions in Minnesota",
+  "type": "Rule",
+  "abstract": "FinCEN is issuing this Geographic Targeting Order, requiring banks and money transmitters located in the Counties of Hennepin and Ramsey, Minnesota to retain and report records of certain payments of $3,000 or more.",
+  "document_number": "2026-16365",
+  "publication_date": "2026-08-11",
+  "effective_on": "2026-08-11",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/11/2026-16365/geographic-targeting-order-imposing-recordkeeping-and-reporting-requirements-on-certain-financial",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/11/2026-16365.txt",
+  "citation": "91 FR 51588",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Order."
+ },
+ {
+  "title": "Extensions of Credit to Insiders",
+  "type": "Proposed Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) is proposing to increase quantitative thresholds for certain extensions of credit to insiders of FDIC-supervised institutions, as restricted by the Federal Reserve Act and regulations promulgated thereunder. Specifically, the proposal would increase the thresholds for certain extensions of credit to executive officers not otherwise specifically authorized by statute from $100,000 to $400,000; and extensions of credit to insiders requiring prior approval by the board of directors from $500,000 to $2,000,000. The proposal would also establish an indexing methodology to periodically update such thresholds over time.",
+  "document_number": "2026-15995",
+  "publication_date": "2026-08-06",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/06/2026-15995/extensions-of-credit-to-insiders",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/06/2026-15995.txt",
+  "citation": "91 FR 50730",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "OCC Rules Regarding the Availability of OCC Information",
+  "type": "Proposed Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC) is proposing changes to its rules on information disclosure. The proposal would clarify the process for obtaining OCC approval to disclose non- public OCC information and allow for the disclosure of confidential supervisory information without OCC approval in certain circumstances, provided that applicable safeguards are observed. It also refines the OCC's process for requesting records under the Freedom of Information Act (FOIA), amends the rules to provide for expedited process of FOIA requests, and makes other structural and conforming changes.",
+  "document_number": "2026-15867",
+  "publication_date": "2026-08-05",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/05/2026-15867/occ-rules-regarding-the-availability-of-occ-information",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/05/2026-15867.txt",
+  "citation": "91 FR 50610",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "4",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "5",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "7",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "21",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "163",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2026-0133"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks; Bank Holding Companies",
+  "type": "Proposed Rule",
+  "abstract": "The Board is inviting public comment on proposed amendments to Regulation O, which governs loans by member banks to their insiders and insiders of their affiliates. The proposed amendments would update and modernize the regulation, increase transparency by clarifying requirements and incorporating existing interpretations, and promote efficiency by reducing regulatory burden. The proposed amendments also would incorporate existing statutory requirements that are not currently reflected in the regulation. Moreover, the proposed amendments would update several outdated dollar-based thresholds in Regulation O and index these thresholds going forward. In addition, the proposed amendments would address the application of Regulation O to member banks that lend to companies that are presumed to be controlled by large asset management companies through passive investment funds. Finally, the proposed amendments would revise and reorganize the regulation to streamline the text and make it more accessible.",
+  "document_number": "2026-15777",
+  "publication_date": "2026-08-04",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/04/2026-15777/loans-to-executive-officers-directors-and-principal-shareholders-of-member-banks-bank-holding",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/04/2026-15777.txt",
+  "citation": "91 FR 49526",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "215",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "225",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulations O and Y",
+   "Docket No. R-1896"
+  ],
+  "action": "Notice of proposed rulemaking with request for public comment."
+ },
+ {
+  "title": "Regulatory Modernization and Relief for Mutual Holding Companies",
+  "type": "Proposed Rule",
+  "abstract": "The Board invites comment on a notice of proposed rulemaking (proposal) to modernize the regulatory framework applicable to mutual holding companies (MHCs), primarily through proposed revisions to Regulation MM (12 CFR part 239), which governs the formation, operations, activities, and conversion of savings and loan holding companies in mutual form. The proposal would amend Regulation MM by, among other things, eliminating certain dividend waiver requirements, reducing burden associated with conversions from mutual-to-stock form, revising certain post-conversion restrictions, eliminating the requirement that subsidiary holding companies of MHCs obtain federal charters, and revising and clarifying other provisions of the regulation. The proposal also would amend the capital rule (12 CFR part 217) to clarify that certain mutual capital instruments may qualify as regulatory capital and to codify model term sheets for mutual capital certificates as appendices to the regulation.",
+  "document_number": "2026-15774",
+  "publication_date": "2026-08-04",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/08/04/2026-15774/regulatory-modernization-and-relief-for-mutual-holding-companies",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/08/04/2026-15774.txt",
+  "citation": "91 FR 49490",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "217",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "239",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Regulations Q and MM",
+   "Docket No. R-1895"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Proposed Amendment to the Definition of Huione Group, a Financial Institution Operating Outside the United States of Primary Money Laundering Concern; Extension of Comment Period",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is extending the comment period for the referenced notice of proposed rulemaking (NPRM) it published to amend the existing definition of Huione Group to include, within the definition of that group, H-Pay Service PLC, and adding and defining the term \"successor entity,\" due to a technological issue with the portal that prevented the public from electronically filing comments to this NPRM for multiple days.",
+  "document_number": "2026-15030",
+  "publication_date": "2026-07-24",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/07/24/2026-15030/proposed-amendment-to-the-definition-of-huione-group-a-financial-institution-operating-outside-the",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/07/24/2026-15030.txt",
+  "citation": "91 FR 46761",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking; extension of comment period."
+ },
+ {
+  "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+  "type": "Proposed Rule",
+  "abstract": "The Board of Governors of the Federal Reserve System (the Board) is inviting comment on a proposed rule that would require its supervised banks to establish and maintain effective anti-money laundering and countering the financing of terrorism (AML/CFT) programs reasonably designed to identify, assess, and mitigate risks of illicit finance. Among other changes, this proposed rule would ensure that Board-supervised banks establish and maintain effective AML/CFT programs that are intended to better achieve the purposes of the Bank Secrecy Act (BSA), culminating in the development of highly useful information related to illicit financial transactions for law enforcement and national security agencies. The amendments are intended to align with changes to AML/CFT program requirements proposed by the Financial Crimes Enforcement Network (FinCEN) to implement provisions of the Anti-Money Laundering Act of 2020 (AML Act) and corresponding changes proposed by the Office of the Comptroller of the Currency (OCC), Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA) (collectively, \"the Agencies\") on April 10, 2026.",
+  "document_number": "2026-13919",
+  "publication_date": "2026-07-09",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/07/09/2026-13919/anti-money-laundering-and-countering-the-financing-of-terrorism-programs",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/07/09/2026-13919.txt",
+  "citation": "91 FR 42363",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "208",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. R-1835"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Request for Information Regarding Promoting Access to Mortgage Credit",
+  "type": "Proposed Rule",
+  "abstract": "This notice requests information from the public about potential regulatory changes that may reduce regulatory burdens and promote access to mortgage credit, as appropriate and consistent with applicable law. The Consumer Financial Protection Bureau (Bureau or CFPB) seeks to reduce unwarranted regulatory burdens to ensure that creditworthy borrowers can access mortgage credit. Specifically, the CFPB is requesting information on industry and consumer burdens related to the integrated mortgage disclosures under the Truth in Lending Act (TILA) and Real Estate Settlement Procedures Act (RESPA) (TILA-RESPA integrated disclosures or TRID), the right of rescission, and reverse mortgage disclosures.",
+  "document_number": "2026-13834",
+  "publication_date": "2026-07-09",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/07/09/2026-13834/request-for-information-regarding-promoting-access-to-mortgage-credit",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/07/09/2026-13834.txt",
+  "citation": "91 FR 42382",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1024",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1026",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket No. CFPB-2026-0018"
+  ],
+  "action": "Notice; request for information."
+ },
+ {
+  "title": "Assessments Thresholds, Rate Schedules, and Adjustments",
+  "type": "Proposed Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) invites public comment on a proposed rule that would amend the assessment regulations in 12 CFR part 327 to: update the $10 billion asset threshold in the definitions of small and large institutions to $30 billion and adjust the threshold every four years to reflect inflation, pursuant to a pre-determined indexing methodology; decrease initial base deposit insurance assessment rate schedules by 2 basis points for small institutions and by 1 basis point for large and highly complex institutions; provide a downward resolution readiness adjustment to assessment rates for large and highly complex institutions, including 0.5 basis points for passing virtual data room testing and 0.5 basis points for providing prescribed data access; and remove obsolete provisions.",
+  "document_number": "2026-13192",
+  "publication_date": "2026-06-30",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/30/2026-13192/assessments-thresholds-rate-schedules-and-adjustments",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/30/2026-13192.txt",
+  "citation": "91 FR 39794",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "327",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Resolution Submissions Required for Covered Insured Depository Institutions",
+  "type": "Proposed Rule",
+  "abstract": "The FDIC is seeking comment on a proposal to revise its regulations that require resolution submissions by insured depository institutions (IDIs) with at least $50 billion in total assets. The proposed rule would modify the current rule by raising and automatically updating the dollar threshold that determines the scope of applicability; reducing the requirements regarding the content of resolution submissions provided to the FDIC, with a focus on information that most directly supports the FDIC's resolution readiness in the event of material distress and failure of a covered IDI; and standardizing content requirements for covered IDIs. The proposed rule would also eliminate the FDIC's credibility assessment of submissions provided by IDIs, as well as expectations for capabilities testing under the current rule.",
+  "document_number": "2026-13191",
+  "publication_date": "2026-06-30",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/30/2026-13191/resolution-submissions-required-for-covered-insured-depository-institutions",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/30/2026-13191.txt",
+  "citation": "91 FR 39546",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "360",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking and request for comment."
+ },
+ {
+  "title": "Disclosure of Information",
+  "type": "Proposed Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) is inviting comment on a notice of proposed rulemaking that would update, clarify, and supplement the FDIC's regulations regarding the disclosure of confidential information by the FDIC and other parties, including by enhancing the ability of insured depository institutions to share confidential supervisory information with affiliates and certain other entities for appropriate business purposes, without seeking prior authorization from the FDIC. The proposal also would significantly simplify and clarify the requirements and restrictions applicable to the FDIC's discretionary disclosure of confidential information. Finally, the proposal would update and simplify the FDIC's rules regarding disclosures required under the Freedom of Information Act and would clarify how and when FDIC information may be disclosed in connection with legal proceedings and as a result of service of process made upon the FDIC and its directors, officers, and employees.",
+  "document_number": "2026-13123",
+  "publication_date": "2026-06-30",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/30/2026-13123/disclosure-of-information",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/30/2026-13123.txt",
+  "citation": "91 FR 39726",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "303",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "306",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "309",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "327",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Real Estate Lending Escrow Accounts",
+  "type": "Rule",
+  "abstract": null,
+  "document_number": "C1-2026-10036",
+  "publication_date": "2026-06-29",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/29/C1-2026-10036/real-estate-lending-escrow-accounts",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/29/C1-2026-10036.txt",
+  "citation": "91 FR 38991",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "34",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "160",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2025-0736"
+  ],
+  "action": null
+ },
+ {
+  "title": "Financial Data Transparency Act Joint Data Standards",
+  "type": "Rule",
+  "abstract": "The OCC, Board, FDIC, NCUA, CFPB, FHFA, CFTC, SEC, and Treasury are publishing a final joint rule to establish data standards to promote interoperability of financial regulatory data across these agencies. The standards established pursuant to this joint rule will later be considered for potential incorporation (to the extent feasible) into data standards to be adopted for certain collections of information in separate rulemakings by the agencies or through other actions taken by the agencies. At the effective date, the joint rule will not change any reporting requirements without further action by the agencies. The agencies are publishing this joint rule as required by the Financial Data Transparency Act of 2022.",
+  "document_number": "2026-12787",
+  "publication_date": "2026-06-25",
+  "effective_on": "2026-10-01",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   },
+   {
+    "raw_name": "FEDERAL RESERVE SYSTEM",
+    "name": "Federal Reserve System",
+    "id": 188,
+    "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+    "parent_id": null,
+    "slug": "federal-reserve-system"
+   },
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   },
+   {
+    "raw_name": "NATIONAL CREDIT UNION ADMINISTRATION",
+    "name": "National Credit Union Administration",
+    "id": 335,
+    "url": "https://www.federalregister.gov/agencies/national-credit-union-administration",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/335",
+    "parent_id": null,
+    "slug": "national-credit-union-administration"
+   },
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   },
+   {
+    "raw_name": "FEDERAL HOUSING FINANCE AGENCY",
+    "name": "Federal Housing Finance Agency",
+    "id": 174,
+    "url": "https://www.federalregister.gov/agencies/federal-housing-finance-agency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/174",
+    "parent_id": null,
+    "slug": "federal-housing-finance-agency"
+   },
+   {
+    "raw_name": "COMMODITY FUTURES TRADING COMMISION",
+    "name": "Commodity Futures Trading Commission",
+    "id": 77,
+    "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+    "parent_id": null,
+    "slug": "commodity-futures-trading-commission"
+   },
+   {
+    "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+    "name": "Securities and Exchange Commission",
+    "id": 466,
+    "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+    "parent_id": null,
+    "slug": "securities-and-exchange-commission"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12787/financial-data-transparency-act-joint-data-standards",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/25/2026-12787.txt",
+  "citation": "91 FR 38246",
+  "significant": true,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "15",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "262",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "304",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "753",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1077",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1226",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "140",
+    "title": 17
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "256",
+    "title": 17
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "151",
+    "title": 31
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2024-0012",
+   "Docket No. R-1837",
+   "Docket No. CFPB-2024-0034",
+   "Release No. 33-11420",
+   "34-105536",
+   "IA-6967",
+   "IC-36163",
+   "File No. S7-2024-05",
+   "Docket No. TREAS-DO-2024-0008"
+  ],
+  "action": "Final rule."
+ },
+ {
+  "title": "Definition of Huione Group, a Financial Institution Operating Outside the United States of Primary Money Laundering Concern",
+  "type": "Proposed Rule",
+  "abstract": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that proposes amending the existing definition of Huione Group to include, within the definition of that group, H-Pay Service PLC, and adding and defining the term \"successor entity.\" With this NPRM, FinCEN does not alter its assessment that Huione Group is a financial institution operating outside the United States of primary money laundering concern, and the existing special measure codified at 31 CFR 1010.664 with respect to Huione Group remains in effect.",
+  "document_number": "2026-12794",
+  "publication_date": "2026-06-25",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12794/definition-of-huione-group-a-financial-institution-operating-outside-the-united-states-of-primary",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/25/2026-12794.txt",
+  "citation": "91 FR 38340",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1010",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism and Sanctions Compliance Risk Management",
+  "type": "Proposed Rule",
+  "abstract": "The Office of the Comptroller of the Currency (OCC), in coordination with the Department of the Treasury's Financial Crimes Enforcement Network (FinCEN) and the Office of Foreign Assets Control (OFAC), proposes to issue regulations to implement the Guiding and Establishing National Innovation for U.S. Stablecoins Act's requirement to issue regulations implementing appropriate Bank Secrecy Act (BSA) and sanctions compliance standards for permitted payment stablecoin issuers subject to the OCC's jurisdiction.",
+  "document_number": "2026-12692",
+  "publication_date": "2026-06-24",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/24/2026-12692/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism-and",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/24/2026-12692.txt",
+  "citation": "91 FR 37840",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "4",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "15",
+    "title": 12
+   },
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "19",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2026-0463"
+  ],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Permitted Payment Stablecoin Issuer Customer Identification Program",
+  "type": "Proposed Rule",
+  "abstract": "The Financial Crimes Enforcement Network (FinCEN), together with the Office of the Comptroller of the Currency (OCC), the Board of Governors of the Federal Reserve System (Board), the Federal Deposit Insurance Corporation (FDIC), and the National Credit Union Administration (NCUA) are jointly issuing this proposed rule to implement certain provisions of the Guiding and Establishing National and Innovation for U.S. Stablecoins Act (GENIUS Act). Specifically, this rulemaking implements the GENIUS Act's directives to treat permitted payment stablecoin issuers as financial institutions under the Bank Secrecy Act and to require issuers to maintain an effective customer identification program.",
+  "document_number": "2026-12460",
+  "publication_date": "2026-06-22",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Financial Crimes Enforcement Network",
+    "name": "Financial Crimes Enforcement Network",
+    "id": 194,
+    "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+    "parent_id": 497,
+    "slug": "financial-crimes-enforcement-network"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/22/2026-12460/permitted-payment-stablecoin-issuer-customer-identification-program",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/22/2026-12460.txt",
+  "citation": "91 FR 37234",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1033",
+    "title": 31
+   }
+  ],
+  "docket_ids": [],
+  "action": "Joint proposed rule."
+ },
+ {
+  "title": "Equal Credit Opportunity (Regulation B); Special Purpose Credit Programs; Rescission",
+  "type": "Rule",
+  "abstract": "The Consumer Financial Protection Bureau (Bureau) is rescinding an advisory opinion issued in December 2020 regarding Regulation B, which implements the Equal Credit Opportunity Act (ECOA), as it applies to certain aspects of special purpose credit programs designed and implemented by for-profit organizations to meet special social needs.",
+  "document_number": "2026-12149",
+  "publication_date": "2026-06-17",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "Consumer Financial Protection Bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "id": 573,
+    "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+    "parent_id": null,
+    "slug": "consumer-financial-protection-bureau"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/17/2026-12149/equal-credit-opportunity-regulation-b-special-purpose-credit-programs-rescission",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/17/2026-12149.txt",
+  "citation": "91 FR 36518",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "1002",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Advisory opinion; rescission."
+ },
+ {
+  "title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+  "type": "Proposed Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) proposes to issue regulations pursuant to the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act) that would implement appropriate Bank Secrecy Act (BSA) and sanctions compliance standards applicable to FDIC-supervised permitted payment stablecoin issuers.",
+  "document_number": "2026-11342",
+  "publication_date": "2026-06-05",
+  "effective_on": null,
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/05/2026-11342.txt",
+  "citation": "91 FR 34171",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "350",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Notice of proposed rulemaking."
+ },
+ {
+  "title": "Unsafe and Unsound Banking Practices: Brokered Deposits and Interest Rate Restrictions; Correction",
+  "type": "Rule",
+  "abstract": "The Federal Deposit Insurance Corporation (FDIC) is correcting a final rule that was published in the Federal Register on January 22, 2021.",
+  "document_number": "2026-11044",
+  "publication_date": "2026-06-03",
+  "effective_on": "2026-06-03",
+  "agencies": [
+   {
+    "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+    "name": "Federal Deposit Insurance Corporation",
+    "id": 164,
+    "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+    "parent_id": null,
+    "slug": "federal-deposit-insurance-corporation"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/06/03/2026-11044/unsafe-and-unsound-banking-practices-brokered-deposits-and-interest-rate-restrictions-correction",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/06/03/2026-11044.txt",
+  "citation": "91 FR 33069",
+  "significant": false,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "337",
+    "title": 12
+   }
+  ],
+  "docket_ids": [],
+  "action": "Correcting amendments."
+ },
+ {
+  "title": "Preemption Determination: State Interest-on-Escrow Laws",
+  "type": "Rule",
+  "abstract": "The OCC is issuing a preemption determination concluding that Federal law preempts State laws that restrict OCC-regulated banks' flexibility to decide whether and to what extent to pay interest or other compensation on funds placed in real estate escrow accounts; or assess fees in connection with such accounts. This preemption determination will provide much-needed clarity to banks and other stakeholders.",
+  "document_number": "2026-10037",
+  "publication_date": "2026-05-19",
+  "effective_on": "2026-06-18",
+  "agencies": [
+   {
+    "raw_name": "DEPARTMENT OF THE TREASURY",
+    "name": "Treasury Department",
+    "id": 497,
+    "url": "https://www.federalregister.gov/agencies/treasury-department",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+    "parent_id": null,
+    "slug": "treasury-department"
+   },
+   {
+    "raw_name": "Office of the Comptroller of the Currency",
+    "name": "Comptroller of the Currency",
+    "id": 80,
+    "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+    "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+    "parent_id": 497,
+    "slug": "comptroller-of-the-currency"
+   }
+  ],
+  "html_url": "https://www.federalregister.gov/documents/2026/05/19/2026-10037/preemption-determination-state-interest-on-escrow-laws",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/05/19/2026-10037.txt",
+  "citation": "91 FR 29350",
+  "significant": null,
+  "cfr_references": [
+   {
+    "chapter": null,
+    "citation_url": null,
+    "part": "34",
+    "title": 12
+   }
+  ],
+  "docket_ids": [
+   "Docket ID OCC-2025-0735"
+  ],
+  "action": "Final rule."
+ }
+]

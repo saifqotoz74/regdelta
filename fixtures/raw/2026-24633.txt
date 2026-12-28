@@ -1,0 +1,1603 @@
+<html>
+<head>
+<title>Federal Register, Volume 91 Issue 232 (Friday, December 4, 2026)</title>
+</head>
+<body><pre>
+[Federal Register Volume 91, Number 232 (Friday, December 4, 2026)]
+[Proposed Rules]
+[Pages 79594-79605]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2026-24633]
+
+
+
+[[Page 79594]]
+
+=======================================================================
+-----------------------------------------------------------------------
+
+DEPARTMENT OF THE TREASURY
+
+Financial Crimes Enforcement Network
+
+31 CFR Part 1010
+
+RIN 1506-AB79
+
+
+Proposal of Special Measure Regarding United Bank Limited UAE as 
+a Financial Institution Operating Outside of the United States of 
+Primary Money Laundering Concern
+
+AGENCY: Financial Crimes Enforcement Network (FinCEN), Treasury.
+
+ACTION: Notice of proposed rulemaking.
+
+-----------------------------------------------------------------------
+
+SUMMARY: FinCEN is issuing a notice of proposed rulemaking (NPRM), 
+pursuant to section 311 of the USA PATRIOT Act, that finds the United 
+Arab Emirates-based branches of United Bank Limited (collectively, 
+United Bank Limited UAE) to be a financial institution operating 
+outside the United States of primary money laundering concern. On the 
+basis of that finding, the NPRM proposes imposing a special measure to 
+prohibit U.S. financial institutions from opening or maintaining a 
+correspondent account for, or on behalf of, United Bank Limited UAE; 
+require U.S. financial institutions to take reasonable steps not to 
+process a transaction for the correspondent account in the United 
+States of a foreign banking institution if such a transaction involves 
+United Bank Limited UAE; and require U.S. financial institutions to 
+apply special due diligence to foreign correspondent accounts that is 
+reasonably designed to guard against the use of foreign correspondent 
+accounts use to process transactions involving United Bank Limited UAE.
+
+DATES: Written comments on the notice of proposed rulemaking must be 
+submitted on or before January 4, 2027.
+
+ADDRESSES: Comments must be submitted in one of the following two ways 
+(please choose only one of the ways listed):
+    <bullet> Federal E-rulemaking Portal: <a href="https://www.regulations.gov">https://www.regulations.gov</a>. 
+If you are reading this document on <a href="http://federalregister.gov">federalregister.gov</a>, you may use 
+the green ``SUBMIT A PUBLIC COMMENT'' button beneath this rulemaking's 
+title to submit a comment to the <a href="http://regulations.gov">regulations.gov</a> docket.
+    <bullet> Mail: Financial Crimes Enforcement Network, P.O. Box 39, 
+Vienna, VA 22183. Refer to Docket Number FINCEN-2026-0331 in the 
+submission.
+
+Do not include any personally identifiable information (such as name, 
+address, or other contact information) or confidential business 
+information that you do not want publicly disclosed. All comments are 
+public records; they are publicly displayed exactly as received, and 
+will not be deleted, modified, or redacted. Comments may be submitted 
+anonymously. Follow the search instructions on <a href="https://www.regulations.gov">https://www.regulations.gov</a> to view public comments.
+
+FOR FURTHER INFORMATION CONTACT: The FinCEN Resource Center at 
+<a href="http://www.fincen.gov/contact">www.fincen.gov/contact</a>.
+
+SUPPLEMENTARY INFORMATION:
+
+I. Statutory Provisions
+
+    Section 311 of the USA PATRIOT Act \1\ (section 311), codified at 
+31 U.S.C. 5318A, grants the Secretary of the Treasury (Secretary) the 
+authority to make a finding that ``reasonable grounds exist for 
+concluding'' that any of the following ``is of primary money laundering 
+concern'':
+---------------------------------------------------------------------------
+
+    \1\ Uniting and Strengthening America by Providing Appropriate 
+Tools Required to Intercept and Obstruct Terrorism Act of 2001 (USA 
+PATRIOT Act), Public Law 107-56, 115 Stat. 272 (Oct. 26, 2001).
+
+    (i) A jurisdiction outside of the United States;
+    (ii) One or more financial institutions operating outside of the 
+United States;
+    (iii) One or more classes of transactions within, or involving, 
+a jurisdiction outside of the United States; or
+    (iv) One or more types of accounts.\2\
+---------------------------------------------------------------------------
+
+    \2\ 31 U.S.C. 5318A(a)(1).
+
+Upon making such a finding, the Secretary is authorized to require 
+domestic financial institutions and domestic financial agencies--
+collectively, ``covered financial institutions'' \3\--to take certain 
+``special measures.'' Specifically, pursuant to section 311, the 
+Secretary may impose one or more of five possible special measures as 
+safeguards to defend the U.S. financial system from money laundering 
+and terrorist financing risks. Through special measures one through 
+four, the Secretary may impose additional recordkeeping, information 
+collection, and reporting requirements on covered financial 
+institutions.\4\ Through special measure five, the Secretary may 
+``prohibit, or impose conditions upon, the opening or maintaining in 
+the United States of a correspondent account or payable-through 
+account'' for or on behalf of a foreign banking institution, if such 
+correspondent account or payable-through account involves the financial 
+institution operating outside of the United States found to be of 
+primary money laundering concern.\5\
+---------------------------------------------------------------------------
+
+    \3\ For purposes of this proposed rulemaking, the term ``covered 
+financial institution'' has the same meaning as provided at 31 CFR 
+1010.605(e)(1). See infra Section VI.A.3.
+    \4\ 31 U.S.C. 5318A(b)(1)-(4).
+    \5\ 31 U.S.C. 5318A(b)(5).
+---------------------------------------------------------------------------
+
+    Before making a finding that reasonable grounds exist for 
+concluding that a financial institution operating outside of the United 
+States (or other jurisdiction, account, or class of transactions) is of 
+primary money laundering concern, the Secretary is required to consult 
+with both the Secretary of State and the Attorney General.\6\ In 
+addition, among the information the Secretary determines to be relevant 
+in making such a finding about a financial institution, the Secretary 
+is required to consider the following potentially relevant 
+institutional factors:
+---------------------------------------------------------------------------
+
+    \6\ 31 U.S.C. 5318A(c)(1).
+---------------------------------------------------------------------------
+
+    <bullet> The extent to which such a financial institution is used 
+to facilitate or promote money laundering in or through a jurisdiction 
+outside the United States, including any money laundering activity by 
+organized criminal groups, international terrorists, or entities 
+involved in the proliferation of weapons of mass destruction (WMD) or 
+missiles;
+    <bullet> The extent to which such a financial institution is used 
+for legitimate business purposes in the jurisdiction; and
+    <bullet> The extent to which the action being proposed is 
+sufficient to ensure, with respect to transactions involving the 
+jurisdiction and institutions operating in the jurisdiction, that the 
+purposes of section 311 continue to be fulfilled, and to guard against 
+international money laundering and other financial crimes.\7\
+---------------------------------------------------------------------------
+
+    \7\ 31 U.S.C. 5318A(c)(2)(B)(i)-(iii). In addition, in the case 
+of a finding relating to a particular jurisdiction, section 311 sets 
+out certain ``jurisdictional factors'' that the Secretary may 
+consider, which are not relevant here. See 31 U.S.C. 
+5318A(c)(2)(A)(i)-(vii).
+---------------------------------------------------------------------------
+
+    In selecting one or more special measures, the Secretary ``shall 
+consult with the Chairman of the Board of Governors of the Federal 
+Reserve System, any other appropriate Federal banking agency (as 
+defined in section 3 of the Federal Deposit Insurance Act), the 
+Secretary of State, the Securities and Exchange Commission, the 
+Commodity Futures Trading Commission, the National Credit Union 
+Administration Board, and in the sole discretion of the Secretary, such 
+other agencies and interested parties as the Secretary may find 
+appropriate.'' \8\ When imposing special measure five, the Secretary 
+must do so ``in consultation with the Secretary of State, the Attorney 
+General, and the Chairman of the Board of
+
+[[Page 79595]]
+
+Governors of the Federal Reserve System.'' \9\ In addition, the 
+Secretary is required to consider the following factors:
+---------------------------------------------------------------------------
+
+    \8\ 31 U.S.C. 5318A(a)(4)(A).
+    \9\ 31 U.S.C. 5318A(b)(5).
+---------------------------------------------------------------------------
+
+    <bullet> Whether similar action has been or is being taken by other 
+nations or multilateral groups;
+    <bullet> Whether the imposition of any particular special measure 
+would create a significant competitive disadvantage, including any 
+undue cost or burden associated with compliance, for financial 
+institutions organized or licensed in the United States;
+    <bullet> The extent to which the action or the timing of the action 
+would have a significant adverse systemic impact on the international 
+payment, clearance, and settlement system, or on legitimate business 
+activities involving the particular jurisdiction, institution, class of 
+transactions, or type of account; and
+    <bullet> The effect of the action on United States national 
+security and foreign policy.\10\
+---------------------------------------------------------------------------
+
+    \10\ 31 U.S.C. 5318A(a)(4)(B)(i)-(iv).
+---------------------------------------------------------------------------
+
+    The authority of the Secretary to administer the Bank Secrecy Act 
+(BSA) \11\ and its implementing regulations, including the authority 
+under section 311 to make such a finding and to impose special 
+measures, has been delegated to FinCEN.\12\
+---------------------------------------------------------------------------
+
+    \11\ The BSA, as amended, is the popular name for a collection 
+of statutory authorities that FinCEN administers that is codified at 
+12 U.S.C. 1829b, 1951-1960 and 31 U.S.C. 5311-5314, 5316-5336, and 
+includes other authorities reflected in notes thereto. Regulations 
+implementing the BSA appear at 31 CFR Chapter X.
+    \12\ See Treasury Order 180-01 (Jan. 14, 2020).
+---------------------------------------------------------------------------
+
+II. Summary
+
+    United Bank Limited UAE consists of all branches of the Pakistan-
+headquartered commercial bank, United Bank Limited, located in the 
+United Arab Emirates (UAE).\13\ Pakistan-based United Bank Limited, and 
+its branches and operations in countries other than the UAE, are 
+expressly excluded from the definition of ``United Bank Limited UAE'' 
+for the purposes of this NPRM.
+---------------------------------------------------------------------------
+
+    \13\ Pakistan-based United Bank Limited commenced its operations 
+in the UAE in 1967 with a branch in Abu Dhabi. United Bank Limited, 
+About Us, <a href="https://ubldigital.com/About-UBL/About-Us/AboutUBL">https://ubldigital.com/About-UBL/About-Us/AboutUBL</a> (last 
+accessed Oct. 19 2026); see also Central Bank of UAE (CBUAE), 
+Licensing, <a href="https://www.centralbank.ae/en/licensing">https://www.centralbank.ae/en/licensing</a> (last accessed 
+Oct. 19, 2026); United Bank Limited, UBL Branch List, <a href="https://ubldigital.com/UAE-Home/Branch-ATM-Locator">https://ubldigital.com/UAE-Home/Branch-ATM-Locator</a> (last accessed Oct. 19, 
+2026).
+---------------------------------------------------------------------------
+
+    Based on public and non-public information, FinCEN assesses that 
+United Bank Limited UAE enables significant access to the U.S. dollar 
+(USD) in support of Iranian illicit finance and sanctions evasion, 
+putting U.S. national security at risk and undermining the integrity of 
+the U.S. financial system.
+    This NPRM sets forth FinCEN's finding that United Bank Limited UAE 
+is a financial institution operating outside of the United States of 
+primary money laundering concern. Accordingly, FinCEN proposes imposing 
+special measure five, under which covered financial institutions: (1) 
+would be prohibited from opening or maintaining a correspondent account 
+for, or on behalf of, United Bank Limited UAE; (2) must take reasonable 
+steps not to process a transaction for the correspondent account in the 
+United States of a foreign banking institution if such a transaction 
+involves United Bank Limited UAE; and (3) must apply special due 
+diligence to their foreign correspondent accounts that is reasonably 
+designed to guard against the use of foreign correspondent accounts to 
+process transactions involving United Bank Limited UAE.
+
+III. Background
+
+    The Islamic Republic of Iran (Iran) is subject to comprehensive 
+U.S. sanctions \14\ and other financial restrictions, including a 
+prohibition on opening or maintaining correspondent accounts in the 
+United States for, or on behalf of, Iranian financial institutions 
+pursuant to section 311.\15\ To evade sanctions, Iran relies on multi-
+jurisdictional ``shadow banking'' networks to sell oil and other 
+commodities abroad, launder the proceeds, fund weapons procurement and 
+support regional terrorist proxies. These shadow banking networks 
+consist of Iran-based exchange houses and front companies that enable 
+sanctioned Iranian entities to access USD and the U.S. financial system 
+through U.S. correspondent banking accounts. Front companies are 
+predominantly registered in third-country jurisdictions such as the UAE 
+to obscure beneficial ownership, disguise the origin of funds, and 
+enable movement of proceeds linked to Iranian sanctions evasion and 
+other illicit activity.
+---------------------------------------------------------------------------
+
+    \14\ The United States maintains comprehensive sanctions on 
+Iran, which prohibit most transactions and activities with Iran by 
+U.S. persons or within the United States, unless exempt or 
+authorized by the U.S. Department of the Treasury's Office of 
+Foreign Assets Control (OFAC). For more information, see OFAC, 
+``Iran Sanctions'' (last accessed Oct. 19, 2026).
+    \15\ See FinCEN, Imposition of Fifth Special Measure Against the 
+Islamic Republic of Iran as a Jurisdiction of Primary Money 
+Laundering Concern, 84 FR 59302 (Nov. 14, 2019); see also 31 CFR 
+1010.661.
+---------------------------------------------------------------------------
+
+    One key facilitator of Iranian shadow banking and sanctions evasion 
+is Mohammad Hossein Shamkhani, the OFAC-designated son of a deceased 
+top political advisor to a deceased former Supreme Leader of Iran, Ali 
+Khamenei.<SUP>16 17</SUP> Shamkhani maintains a network comprised of a 
+vast fleet of vessels, ship management firms, and front companies--some 
+posing as legitimate financial services firms and, as discussed below, 
+some of which are customers of United Bank Limited UAE--that 
+facilitates the export of and launders billions in profits from global 
+sales of Iranian and Russian crude oil and other petroleum 
+products.\18\ The network employs significant measures to disguise its 
+operations, which also include containerized shipping and commodities 
+trading, and engages in sanctions evasion designed to allow Iranian 
+actors to transact in USD.\19\
+---------------------------------------------------------------------------
+
+    \16\ Treasury, Press Release, Treasury Takes Massive Action 
+Against High-Profile Iranian Network (July 30, 2025), <a href="https://home.treasury.gov/news/press-releases/sb0215">https://home.treasury.gov/news/press-releases/sb0215</a>.
+    \17\ See Samuel Granados, Diagramming the Latest Blows to Iran's 
+Leadership, NYT (Mar. 17, 2026), <a href="https://www.nytimes.com/2026/03/17/world/middleeast/iran-leaders-killed-war-strikes.html">https://www.nytimes.com/2026/03/17/world/middleeast/iran-leaders-killed-war-strikes.html</a>.
+    \18\ Treasury, Press Release, Treasury Takes Massive Action 
+Against High-Profile Iranian Network (July 30, 2025), <a href="https://home.treasury.gov/news/press-releases/sb0215">https://home.treasury.gov/news/press-releases/sb0215</a>.
+    \19\ Id.; FinCEN, FIN-2026-Alert002, FinCEN Alert on the Use of 
+Front Companies, Financial Facilitators, and Digital Asset 
+Infrastructure by Iran's Islamic Revolutionary Guard Corps to Evade 
+Sanctions and Launder Proceeds (May 11, 2026), <a href="https://www.fincen.gov/system/files/2026-05/FinCEN-Alert-IRGC.pdf">https://www.fincen.gov/system/files/2026-05/FinCEN-Alert-IRGC.pdf</a>; Treasury, 
+Press Release, Treasury Intensifies Pressure on Shamkhani's 
+Expansive Illicit Shipping Empire (July 14, 2026), <a href="https://home.treasury.gov/news/press-releases/sb0562">https://home.treasury.gov/news/press-releases/sb0562</a>.
+---------------------------------------------------------------------------
+
+    FinCEN previously identified approximately nine billion USD of 
+potential Iranian shadow banking activity that occurred through U.S. 
+correspondent accounts in 2024, and since then has identified hundreds 
+of millions of USD in continued shadow banking activity, including 
+through accounts at UAE financial institutions.\20\ It is, therefore, 
+critical to address the role that financial institutions operating 
+outside of the United States, including in the UAE, play in 
+facilitating Iranian shadow banking networks.
+---------------------------------------------------------------------------
+
+    \20\ FinCEN, FIN-2025-A002, FinCEN Advisory on the Iranian 
+Regime's Illicit Oil Smuggling Activities, Shadow Banking Networks, 
+and Weapons Procurement Efforts (June 6, 2025), <a href="https://www.fincen.gov/system/files/FinCEN-Advisory-Illicit-Oil-Smuggling-508.pdf">https://www.fincen.gov/system/files/FinCEN-Advisory-Illicit-Oil-Smuggling-508.pdf</a>; FinCEN, Financial Trend Analysis, Iranian Shadow Banking: 
+Trends in Bank Secrecy Act Data (Oct. 2025), <a href="https://www.fincen.gov/system/files/2025-10/FTA-Iranian-Shadow-Banking.pdf">https://www.fincen.gov/system/files/2025-10/FTA-Iranian-Shadow-Banking.pdf</a>; FinCEN, FIN-
+2026-Alert002, FinCEN Alert on the Use of Front Companies, Financial 
+Facilitators, and Digital Asset Infrastructure by Iran's Islamic 
+Revolutionary Guard Corps to Evade Sanctions and Launder Proceeds 
+(May 11, 2026), <a href="https://www.fincen.gov/system/files/2026-05/FinCEN-Alert-IRGC.pdf">https://www.fincen.gov/system/files/2026-05/FinCEN-Alert-IRGC.pdf</a>.
+
+---------------------------------------------------------------------------
+
+[[Page 79596]]
+
+IV. Finding That United Bank Limited UAE Is a Financial Institution 
+Operating Outside of the United States
+
+    As set forth above, section 311 authorizes FinCEN, through 
+delegated authority, to make a finding ``that reasonable grounds exist 
+for concluding'' that ``[one] or more financial institutions operating 
+outside of the United States'' is ``of primary money laundering 
+concern.'' \21\ A prerequisite to such a finding is that the 
+institution is a ``financial institution operating outside of the 
+United States.'' \22\
+---------------------------------------------------------------------------
+
+    \21\ 31 U.S.C. 5318A(a)(1).
+    \22\ 31 U.S.C. 5318A(a)(1) authorizes the imposition of special 
+measures on, among others, ``financial institutions operating 
+outside of the United States.'' Of the five special measures 
+authorized by the statute, special measure five authorizes 
+``Prohibitions or Conditions on Opening or Maintaining Certain 
+Correspondent or Payable-Through Accounts.'' The statute goes on to 
+define the terms ``correspondent account'' and ``payable-through 
+account'' with reference to payments made on behalf of a ``foreign 
+financial institution''--a term that is otherwise undefined. For the 
+purposes of this NPRM, and under these facts, FinCEN finds that 
+United Bank Limited UAE is both a foreign financial institution and 
+a financial institution outside of the United States for the 
+purposes of section 311.
+---------------------------------------------------------------------------
+
+    United Bank Limited UAE is a commercial bank in the UAE offering a 
+range of retail and wholesale banking services.\23\ A ``financial 
+institution'' for purposes of section 311 includes ``a commercial bank 
+or trust company.'' \24\ United Bank Limited UAE is therefore a 
+financial institution within the meaning of section 311. United Bank 
+Limited UAE operates under UAE banking regulations and is regulated by 
+the Central Bank of the UAE (CBUAE), the UAE financial supervisor.\25\ 
+Accordingly, FinCEN finds that reasonable grounds exist to conclude 
+that United Bank Limited UAE is a financial institution operating 
+outside of the United States.
+---------------------------------------------------------------------------
+
+    \23\ United Bank Limited, Annual Report 2025, p. 34 (2026), 
+<a href="https://ubldigital.com/Portals/0/pdf/UBL_AR_2025.pdf">https://ubldigital.com/Portals/0/pdf/UBL_AR_2025.pdf</a>; United Bank 
+Limited, UAE Home, <a href="https://ubldigital.com/uae-home">https://ubldigital.com/uae-home</a> (last accessed 
+Oct. 19, 2026); BankCheck, United Bank Limited, United Arab 
+Emirates, <a href="https://bankcheck.app/banks-and-fis/search#about=AE-557507JX">https://bankcheck.app/banks-and-fis/search#about=AE-557507JX</a> (last accessed Oct. 19, 2026).
+    \24\ 31 U.S.C. 5312(a)(2)(B).
+    \25\ CBUAE, Licensing, <a href="https://www.centralbank.ae/en/licensing">https://www.centralbank.ae/en/licensing</a> 
+(last accessed Oct. 19, 2026).
+---------------------------------------------------------------------------
+
+V. Finding That United Bank Limited UAE Is of Primary Money Laundering 
+Concern
+
+    Pursuant to 31 U.S.C. 5318A(a)(1), FinCEN finds that reasonable 
+grounds exist for concluding that United Bank Limited UAE is a 
+financial institution operating outside of the United States of primary 
+money laundering concern. Below is a discussion of the relevant 
+statutory factors FinCEN considered in making this finding.
+
+A. The Extent to Which United Bank Limited UAE Is Used To Facilitate or 
+Promote Money Laundering, Including any Money Laundering Activity by 
+Organized Criminal Groups, International Terrorists, or Entities 
+Involved in the Proliferation of WMD or Missiles
+
+    Based on public and non-public information, FinCEN assesses that 
+United Bank Limited UAE serves as a significant facilitator of Iranian 
+shadow banking. Indeed, based on non-public information, FinCEN 
+observed United Bank Limited UAE to have facilitated a significant 
+percentage of potential Iranian shadow banking transactions since 
+January 2024, which is particularly notable when compared to the size 
+of its assets.
+    Overall, FinCEN identified 18 potential Iranian shadow banking 
+front companies transacting over USD 775 million using accounts with 
+United Bank Limited UAE since January 2024, including approximately USD 
+495 million in transactions from August 2025 to August 2026. United 
+Bank Limited UAE customers that FinCEN has identified as potential 
+Iranian shadow banking front companies and that engaged in these 
+transactions include, but are not limited to:
+    1. Etana Trading DMCC. Etana Trading DMCC, a UAE-based firm 
+operated by Iranian financial facilitators, has been involved in 
+transporting oil and laundering revenue generated by the illicit oil 
+transport network of Mohammad Hossein Shamkhani.\26\ On July 30, 2025, 
+Treasury's Office of Foreign Assets Control (OFAC) designated Etana 
+Trading DMCC pursuant to Executive Order (E.O.) 13902 for having 
+materially assisted, sponsored, or provided financial, material, or 
+technological support for, or goods or services to or in support of, 
+UAE-based Nest Wise Petroleum L.L.C., which was designated on the same 
+day.\27\ According to OFAC, while it maintained the appearance of a 
+legitimate trader of oil and gas, Nest Wise Petroleum, in reality, 
+managed much of the Shamkhani network's purchase of Iranian and Russian 
+oil and gas and its subsequent shipment and illicit sale to overseas 
+buyers in U.S. dollars.\28\ FinCEN's analysis of non-public information 
+identified that, between 2024 and 2025, United Bank Limited UAE 
+processed over USD 105 million in transactions for Etana Trading DMCC.
+---------------------------------------------------------------------------
+
+    \26\ Treasury, Press Release, Treasury Takes Massive Action 
+Against High-Profile Iranian Network (July 30, 2025), <a href="https://home.treasury.gov/news/press-releases/sb0215">https://home.treasury.gov/news/press-releases/sb0215</a>.
+    \27\ Id.
+    \28\ Id.
+---------------------------------------------------------------------------
+
+    2. Shipza Shipping Limited. Marshall Islands-based Shipza Shipping 
+Limited has acted as a Shamkhani network shipping company and has been 
+linked to multiple sanctioned vessels used by the network to transport 
+cargo.\29\ On July 30, 2025, OFAC designated Shipza Shipping Limited 
+pursuant to E.O. 13902 for being owned or controlled by, or having 
+acted or purported to act for or on behalf of, directly or indirectly, 
+Mohammad Hossein Shamkhani.\30\ FinCEN's analysis of non-public 
+information identified that United Bank Limited UAE processed over USD 
+47 million in transactions for Shipza Shipping Limited in 2025.
+---------------------------------------------------------------------------
+
+    \29\ Treasury, Press Release, Economic Fury Targets Illicit Oil 
+Smuggling Network Run by Iranian Regime Elite (Apr. 15, 2026), 
+<a href="https://home.treasury.gov/news/press-releases/sb0443">https://home.treasury.gov/news/press-releases/sb0443</a>.
+    \30\ Id.
+---------------------------------------------------------------------------
+
+    3. Volta Container Line. On July 14, 2026, OFAC designated UAE-
+based Volta Shipping Services LLC pursuant to E.O. 13902 for having 
+materially assisted, sponsored, or provided financial, material, or 
+technological support for, or goods or services to or in support of, 
+Mohammad Hossein Shamkhani.\31\ Volta Shipping Services LLC--which is 
+also known as Volta Container Line FZCO--has enabled the Shamkhani 
+network to carry illicit goods to and from Iran. FinCEN's analysis of 
+non-public information identified that Volta Container Line FZCO--and 
+therefore Volta Shipping Services LLC--was a United Bank Limited UAE 
+client since at least April 2026.\32\
+---------------------------------------------------------------------------
+
+    \31\ Treasury, Press Release, Treasury Intensifies Pressure on 
+Shamkhani's Expansive Illicit Shipping Empire (July 14, 2026), 
+<a href="https://home.treasury.gov/news/press-releases/sb0562">https://home.treasury.gov/news/press-releases/sb0562</a>.
+    \32\ Id.; Time to Cargo, Volta Shipping, <a href="https://timetocargo.com/shipping-lines/volta-shipping">https://timetocargo.com/shipping-lines/volta-shipping</a> (last accessed Oct. 
+19, 2026); <a href="http://eTrackCargo.com">eTrackCargo.com</a>, Volta Container Line Tracking, <a href="https://www.etrackcargo.com/volta-container-line-tracking/">https://www.etrackcargo.com/volta-container-line-tracking/</a> (last accessed 
+Oct. 19, 2026); OFAC, Iran Designation Update, <a href="https://ofac.treasury.gov/recent-actions/20261109">https://ofac.treasury.gov/recent-actions/20261109</a> (last accessed Nov. 9, 
+2026).
+---------------------------------------------------------------------------
+
+B. The Extent to Which United Bank Limited UAE Is Used for Legitimate 
+Business Purposes
+
+    In making a finding that reasonable grounds exist for concluding 
+that a financial institution operating outside of the United States is 
+of primary money laundering concern so as to authorize the imposition 
+of special measures, FinCEN may consider the extent to
+
+[[Page 79597]]
+
+which the financial institution is ``used for legitimate business 
+purposes.'' \33\
+---------------------------------------------------------------------------
+
+    \33\ 31 U.S.C. 5318A(c)(2)(B)(ii).
+---------------------------------------------------------------------------
+
+    United Bank Limited UAE is a commercial bank offering a variety of 
+financial services, including retail and wholesale banking 
+services.\34\ It has a total of approximately USD 3.8 billion in assets 
+\35\ and, according to the CBUAE, is one of 63 registered banks in the 
+UAE.\36\ United Bank Limited UAE has at least three direct U.S. 
+correspondent relationships through which it accesses the U.S. 
+financial system.
+---------------------------------------------------------------------------
+
+    \34\ United Bank Limited, Annual Report 2025 (2026), p. 34, 
+<a href="https://ubldigital.com/Portals/0/pdf/UBL_AR_2025.pdf">https://ubldigital.com/Portals/0/pdf/UBL_AR_2025.pdf</a>; United Bank 
+Limited, UAE Home, <a href="https://ubldigital.com/uae-home">https://ubldigital.com/uae-home</a> (last accessed 
+Oct. 19, 2026).
+    \35\ According to the June 30, 2026, interim financial statement 
+for Pakistan-based United Bank Limited, all international branches 
+of United Bank Limited (seven in UAE, one in Qatar, one in Bahrain 
+as of that date) had Pakistan rupee (PKR) 1,473,709,201,000 in 
+assets as of June 30, 2026. United Bank Limited, Beyond the Limits, 
+Into the Future: Six Months Ended (Un-Audited) June 30, 2026 (2026), 
+p. 35, <a href="https://ubldigital.com/portals/0/Pdf/UBL-Interim-Financials-June-30-2026.pdf">https://ubldigital.com/portals/0/Pdf/UBL-Interim-Financials-June-30-2026.pdf</a>. The PKR/USD exchange rate for June 30, 2026, was 
+0.00359, equaling an estimated asset size of around USD 5.3 billion 
+for all United Bank Limited international branches.
+    \36\ CBUAE, Licensing, <a href="https://www.centralbank.ae/en/licensing">https://www.centralbank.ae/en/licensing</a> 
+(last accessed Oct. 19, 2026).
+---------------------------------------------------------------------------
+
+    Although FinCEN does not have fulsome insight into the scope of 
+United Bank Limited UAE's legitimate activities, for purposes of this 
+proposed action, FinCEN assumes that a portion of United Bank Limited 
+UAE's business activities are legitimate. However, FinCEN has 
+identified at least USD 775 million in potential Iranian shadow banking 
+activity moving through United Bank Limited UAE since 2024, an 
+indication of inadequate anti-money laundering/countering the financing 
+of terrorism (AML/CFT) controls at this financial institution. FinCEN 
+assesses that any legitimate activities do not outweigh the risks posed 
+by United Bank Limited UAE's facilitation of Iranian shadow banking, 
+and the need to protect U.S. financial institutions from the money 
+laundering risks presented by United Bank Limited UAE.
+
+C. The Extent to Which the Action Proposed by FinCEN Would Guard 
+Against International Money Laundering and Other Financial Crimes
+
+    In making a finding that reasonable grounds exist for concluding 
+that a financial institution operating outside of the United States is 
+of primary money laundering concern, thereby authorizing the imposition 
+of special measures, FinCEN may consider the extent to which such 
+action is ``sufficient to ensure'' that the purpose of the BSA 
+``continue[s] to be fulfilled, and to guard against international money 
+laundering and other financial crimes.'' \37\ FinCEN anticipates that, 
+by finding that United Bank Limited UAE is a financial institution 
+operating outside the United States of primary money laundering concern 
+and imposing special measure five, as proposed here, U.S. financial 
+institutions, their foreign correspondents, and their regulators, may 
+act to mitigate the money laundering risks posed by transactions 
+involving United Bank Limited UAE, and, that imposing special measure 
+five would sufficiently safeguard the U.S., and international, 
+financial systems by restricting the ability of United Bank Limited UAE 
+to access the U.S. financial system.
+---------------------------------------------------------------------------
+
+    \37\ 31 U.S.C. 5318A(c)(2)(B)(iii).
+---------------------------------------------------------------------------
+
+VI. Proposed Special Measure
+
+    Having found that United Bank Limited UAE is a financial 
+institution operating outside of the United States that is of primary 
+money laundering concern, FinCEN proposes imposing a prohibition on the 
+opening or maintaining of correspondent or payable-through accounts 
+under special measure five. Special measure five authorizes the 
+Secretary to prohibit or impose conditions upon the opening or 
+maintaining in the United States of a correspondent account or payable-
+through account, if such account ``involves'' a financial institution 
+of primary money laundering concern.\38\ United Bank Limited UAE 
+accesses USD through at least three direct correspondent accounts with 
+U.S. financial institutions. As discussed above, FinCEN has determined 
+that special measure five will most effectively mitigate the risks 
+posed by United Bank Limited UAE.
+---------------------------------------------------------------------------
+
+    \38\ 31 U.S.C. 5318A(b)(5).
+---------------------------------------------------------------------------
+
+    In proposing this special measure, FinCEN considered the factors 
+set forth in section 311, as set forth below,\39\ as well as the other 
+special measures available under section 311. FinCEN consulted with 
+representatives and staff of the Board of Governors of the Federal 
+Reserve System, the Office of the Comptroller of the Currency, the 
+Secretary of State, the Securities and Exchange Commission, the 
+Commodity Futures Trading Commission, the National Credit Union 
+Administration, the Federal Deposit Insurance Corporation, and the 
+Attorney General.\40\ These consultations involved obtaining 
+interagency views on the imposition of special measure five and the 
+effects that such a prohibition would have on the U.S. domestic and 
+international financial systems.
+---------------------------------------------------------------------------
+
+    \39\ 31 U.S.C. 5318A(a)(4)(B)(i)-(iv).
+    \40\ 31 U.S.C 5318A(a)(4)(A), (b)(5).
+---------------------------------------------------------------------------
+
+A. Whether Similar Action Has Been or Is Being Taken by Other Nations 
+or Multilateral Groups Regarding United Bank Limited UAE
+
+    FinCEN is not aware of any investigation by other nations regarding 
+United Bank Limited UAE and no actions have been taken thus far that 
+would protect the U.S. financial system from the money laundering risks 
+presented by United Bank Limited UAE.
+
+B. Whether the Imposition of any Particular Special Measure Would 
+Create a Significant Competitive Disadvantage, Including any Undue Cost 
+or Burden Associated With Compliance, for Financial Institutions 
+Organized or Licensed in the United States
+
+    While FinCEN assesses that the prohibition proposed in this NPRM 
+would place some cost and burden on covered financial institutions, 
+these burdens are neither undue nor inappropriate in view of the threat 
+posed by the illicit activity facilitated by United Bank Limited UAE.
+    United Bank Limited UAE provides USD-denominated correspondent 
+banking services to its customers directly through at least three 
+correspondent relationships with U.S. financial institutions. These 
+accounts may be used for commercial payments, foreign exchange, and 
+money market transactions. Covered financial institutions and 
+transaction partners have ample opportunity to arrange for alternative 
+payment mechanisms in the absence of correspondent banking 
+relationships with United Bank Limited UAE.
+    Thus, a prohibition on correspondent banking with United Bank 
+Limited UAE is expected to impose minimal additional compliance costs 
+for covered financial institutions, which would most commonly involve 
+adding United Bank Limited UAE to preexisting sanctions screening and 
+money laundering monitoring tools. FinCEN assesses that due to the 
+risks posed by United Bank Limited UAE's facilitation of money 
+laundering, the additional burden on covered financial institutions in 
+preventing the opening or maintaining of correspondent accounts with 
+United Bank Limited UAE, as well as conducting due diligence on foreign 
+correspondent account holders and notifying them of the prohibition, 
+will be minimal.
+
+[[Page 79598]]
+
+C. The Extent to Which the Action or the Timing of the Action Would 
+Have a Significant Adverse Systemic Impact on the International 
+Payment, Clearance, and Settlement System, or on Legitimate Business 
+Activities of United Bank Limited UAE
+
+    FinCEN assesses that imposing the proposed special measure would 
+have minimal systematic impact upon the international payment, 
+clearance, and settlement system. FinCEN assesses that prohibiting 
+United Bank Limited UAE's access to U.S. correspondent banking channels 
+would not affect overall cross-border transaction volumes. Further, a 
+prohibition under special measure five would not prevent United Bank 
+Limited UAE from conducting legitimate business activities in other 
+foreign currencies, so long as a covered financial institution is not 
+involved.
+
+D. The Effect of the Proposed Action on United States National Security 
+and Foreign Policy
+
+    As described above, evidence available to FinCEN demonstrates that 
+United Bank Limited UAE serves as a significant conduit for Iranian 
+shadow banking. Imposing special measure five will: (1) close United 
+Bank Limited UAE's access to the U.S. financial system; (2) inhibit 
+United Bank Limited UAE's ability to act as an illicit finance 
+facilitator; and (3) raise awareness of the methods used by illicit 
+actors to circumvent sanctions and finance terrorism.
+
+E. Consideration of Alternative Special Measures
+
+    In assessing the appropriate special measure to impose, FinCEN 
+considered alternatives to a prohibition on the opening or maintaining 
+in the United States of correspondent accounts or payable-through 
+accounts, including the imposition of one or more of the first four 
+special measures or imposing conditions on the opening or maintaining 
+of correspondent accounts under special measure five. Having considered 
+these alternatives, FinCEN assesses that, for the reasons set out 
+below, none of the other special measures available under section 311 
+or merely imposing conditions under special measure five would 
+appropriately address the risks posed by United Bank Limited UAE and 
+the urgent need to prevent it from accessing the U.S. financial system 
+through correspondent banking.
+    United Bank Limited UAE presents a significant money laundering 
+risk for facilitation of Iranian shadow banking activity. Because of 
+the nature and extent of illicit funds transiting United Bank Limited 
+UAE, any special measure intended to mandate additional information 
+collection would likely be ineffective and insufficient to address the 
+risks posed by United Bank Limited UAE's continued access to the U.S. 
+financial system. For example, FinCEN considered special measure two, 
+which may require domestic financial institutions to ``obtain and 
+retain information concerning the beneficial ownership of any account 
+opened or maintained in the United States by a foreign person.'' \41\ 
+However, FinCEN determined that this special measure would likely be 
+ineffective since the concerns involving United Bank Limited UAE do not 
+involve the opening or maintaining of accounts in the United States by 
+foreign persons. Likewise, FinCEN considered imposing additional 
+reporting obligations under special measures one, three, and four, and 
+determined that such obligations would not be effective. For instance, 
+the provision under special measure one--that ``the identity and 
+address of the participants in a transaction or relationship, including 
+the identity of the originator of any funds transfer'' be collected in 
+records and reports--could be circumvented by the operations of Iranian 
+front companies, wherein the reported identity of the originator serves 
+to obscure the true beneficial owner or originator.\42\ Moreover, the 
+requirements under special measures three and four that domestic 
+financial institutions obtain ``with respect to each customer (and each 
+such representative), information that is substantially comparable to 
+that which the depository institution obtains in the ordinary course of 
+business with respect to its customers residing in the United States,'' 
+are also likely to be ineffective for the same reasons.\43\ Indeed, in 
+respect of all such special measures, FinCEN is already generally aware 
+of the money laundering threats posed by United Bank Limited UAE's 
+customer base, which prompted this action, and merely requiring U.S. 
+institutions to collect additional information would impose a 
+disproportionate compliance burden, with no guarantee that the risks 
+presented by United Bank Limited UAE would be addressed.
+---------------------------------------------------------------------------
+
+    \41\ 31 U.S.C. 5318A(b)(2).
+    \42\ 31 U.S.C. 5318A(b)(1)(B)(i).
+    \43\ 31 U.S.C 5318A(b)(3)(B), (b)(4)(B).
+---------------------------------------------------------------------------
+
+    FinCEN similarly assesses that merely imposing conditions under 
+special measure five would be inadequate to address the risks posed by 
+United Bank Limited UAE 's activities. Special measure five enables 
+FinCEN to impose conditions as an alternative to a prohibition on the 
+opening or maintaining of correspondent accounts.\44\ Given United Bank 
+Limited UAE 's facilitation of money laundering, FinCEN determined that 
+imposing any condition would not be an effective measure to safeguard 
+the U.S. financial system. FinCEN assesses that the estimated USD 775 
+million worth of potential Iranian shadow banking funds laundered 
+through United Bank Limited UAE outweighs the value in providing 
+conditioned access to the U.S. financial system for any purportedly 
+legitimate business activity. Conditions on the opening or maintaining 
+of correspondent accounts would likely be inefficient or, given United 
+Bank Limited UAE's inadequate AML/CFT controls, insufficient to prevent 
+illicit financial flows through the U.S. financial system.
+---------------------------------------------------------------------------
+
+    \44\ 31 U.S.C. 5318A(b)(5).
+---------------------------------------------------------------------------
+
+    In sum, FinCEN assesses that any condition or additional 
+recordkeeping or reporting requirement would be an ineffective or 
+inefficient way to safeguard the U.S. financial system from the illicit 
+behavior facilitated by United Bank Limited UAE. Such measures would 
+not prevent United Bank Limited UAE from accessing the correspondent 
+accounts of U.S. financial institutions, thus leaving the U.S. 
+financial system vulnerable to processing illicit transfers, resulting 
+in significant national security and money laundering risk. In 
+addition, no recordkeeping and/or reporting requirements or conditions 
+would be sufficient to guard against the risks posed by a financial 
+institution that processes transactions designed to obscure the 
+transactions' true nature and are ultimately for the benefit of illicit 
+actors. Therefore, FinCEN has determined that a prohibition on opening 
+or maintaining correspondent banking relationships is the only special 
+measure available under section 311 that can adequately protect the 
+U.S. financial system from the illicit finance risk posed by United 
+Bank Limited UAE. For these reasons, and after thorough consideration 
+of alternate measures, FinCEN assesses that no measures short of full 
+prohibition on correspondent or payable-through banking access would be 
+sufficient to address the money laundering risks posed by United Bank 
+Limited UAE.
+
+VII. Section-by-Section Analysis
+
+    The goal of this proposed rule is to combat and deter illicit 
+activity, including illicit activity involving Iranian-affiliated money 
+laundering through United Bank Limited UAE, and
+
+[[Page 79599]]
+
+to prevent United Bank Limited UAE from using the U.S. financial system 
+to enable illicit financial activity.
+
+A. 1010.669(a)--Definitions
+
+1. Definition of United Bank Limited UAE
+    The term ``United Bank Limited UAE'' means all subsidiaries, 
+branches, and offices of United Bank Limited in the UAE operating as a 
+financial institution outside of the United States. As of the date of 
+issuance of this NPRM, this includes, but is not limited to, five 
+branches in Dubai (located in Business Bay, Deira, Bur Dubai, Gold and 
+Diamond Park, and Muroor); one branch in Abu Dhabi; and one branch in 
+Sharjah. Pakistan-based United Bank Limited, and its branches and 
+operations in countries other than the UAE, are expressly excluded from 
+the definition of ``United Bank Limited UAE'' for the purposes of this 
+NPRM.
+2. Definition of Correspondent Account
+    The term ``correspondent account'' is defined by reference to the 
+definition contained in 31 CFR 1010.605(c)(1)(ii). In the case of a 
+U.S. depository institution, this definition includes most types of 
+banking relationships between a U.S. depository institution and a 
+foreign bank that are established to provide regular services, 
+dealings, and other financial transactions, including a demand deposit, 
+savings deposit, or other transaction or asset account, and a credit 
+account or other extension of credit. FinCEN is using the same 
+definition of ``account'' for purposes of this proposed rule as is 
+established for depository institutions in the final rule implementing 
+the provisions of section 312 of the USA PATRIOT Act, requiring 
+enhanced due diligence for correspondent accounts maintained for 
+certain foreign banks.\45\ Under this definition, ``payable-through 
+accounts'' are a type of correspondent account.
+---------------------------------------------------------------------------
+
+    \45\ See 31 CFR 1010.605(c)(2)(i).
+---------------------------------------------------------------------------
+
+    In the case of securities broker-dealers, futures commission 
+merchants, introducing brokers in commodities, and investment companies 
+that are open-end companies (mutual funds), FinCEN is also using the 
+same definition of ``account'' for purposes of this proposed rule as 
+was established for these entities in the final rule implementing the 
+provisions of section 312 of the USA PATRIOT Act, requiring due 
+diligence for correspondent accounts maintained for certain foreign 
+banks.\46\
+---------------------------------------------------------------------------
+
+    \46\ See 31 CFR 1010.605(c)(2)(ii)-(iv).
+---------------------------------------------------------------------------
+
+3. Definition of Covered Financial Institution
+    The term ``covered financial institution'' is defined by reference 
+to 31 CFR 1010.605(e)(1), the same definition used in the BSA rule (31 
+CFR 1010.610) requiring the establishment of due diligence programs for 
+correspondent accounts for foreign financial institutions. In general, 
+this definition includes the following:
+    <bullet> a bank;
+    <bullet> a broker or dealer in securities;
+    <bullet> a futures commission merchant or an introducing broker in 
+commodities; and
+    <bullet> a mutual fund.
+4. Definition of Financial Institution Operating Outside of the United 
+States
+    Pursuant to 31 U.S.C. 5318A(e)(4), the term ``financial institution 
+operating outside of the United States'' means any business or agency 
+operating, in whole or in part, outside of the United States that 
+engages in any activity which is similar to, related to, or a 
+substitute for any activity in which any financial institution, as 
+defined in 31 U.S.C. 5312(a)(2), engages.
+    FinCEN is including this definition as the proposed definition of 
+``United Bank Limited UAE'' incorporates this phrase. As discussed 
+above, 31 U.S.C. 5312 permits FinCEN, by regulation, to define as a 
+``financial institution'' any business or agency that engages in any 
+activity that FinCEN determines is an activity similar to, related to, 
+or a substitute for any activity in which any business defined as a 
+``financial institution'' in 31 U.S.C. 5312 is authorized to engage.
+5. Definition of Foreign Banking Institution
+    The term ``foreign banking institution'' means a bank organized 
+under foreign law, or an agency, branch, or office located outside the 
+United States of a bank. The term does not include an agent, agency, 
+branch, or office within the United States of a bank organized under 
+foreign law.
+6. Definition of Subsidiary
+    The term ``subsidiary'' means a company of which more than 50 
+percent of the voting stock or an otherwise controlling interest is 
+owned by another company.
+
+B. 1010.669(b)--Prohibition on Accounts and Due Diligence Requirements 
+for Covered Financial Institutions
+
+1. Prohibition on Opening or Maintaining Correspondent Accounts
+    Proposed section 1010.669(b)(1) prohibits covered financial 
+institutions from opening or maintaining in the United States a 
+correspondent account for, or on behalf of, United Bank Limited UAE.
+2. Prohibition on Use of Correspondent Accounts Involving United Bank 
+Limited UAE
+    Proposed section 1010.669(b)(2) requires covered financial 
+institutions to take reasonable steps not to process a transaction for 
+the correspondent account of a foreign banking institution in the 
+United States if such a transaction involves United Bank Limited UAE. 
+Such reasonable steps are described in 1010.669(b)(3), which sets forth 
+the special due diligence requirements a covered financial institution 
+would be required to take when it knows or has reason to believe that a 
+transaction involves United Bank Limited UAE.
+3. Special Due Diligence for Correspondent Accounts
+    As a corollary to the prohibition set forth in proposed section 
+1010.669(b)(1) and (2), proposed section 1010.669(b)(3) requires 
+covered financial institutions to apply special due diligence to all of 
+their foreign correspondent accounts that is reasonably designed to 
+guard against such accounts being used to process transactions 
+involving United Bank Limited UAE. As part of that special due 
+diligence, covered financial institutions would be required to notify 
+those foreign correspondent account holders that the covered financial 
+institutions know or have reason to believe provide services to United 
+Bank Limited UAE, that such correspondents may not provide United Bank 
+Limited UAE with access to the correspondent account maintained at the 
+covered financial institution. A covered financial institution may 
+satisfy this notification requirement using the following notice:
+
+    Notice: Pursuant to U.S. regulations issued under Section 311 of 
+the USA PATRIOT Act, see 31 CFR 1010.669, we are prohibited from 
+opening or maintaining in the United States a correspondent account 
+for, or on behalf of, United Bank Limited UAE. The regulations also 
+require us to notify you that you may not provide United Bank 
+Limited UAE, including any of its subsidiaries, branches, and 
+offices, access to the correspondent account you hold at our 
+financial institution. If we become aware that the correspondent 
+account you hold at our financial institution has processed any 
+transactions involving United Bank Limited UAE, including any of its 
+subsidiaries, branches, and offices, we will be required to take 
+appropriate steps to prevent such access, including terminating your 
+account.
+
+The purpose of the notice requirement is to aid cooperation with 
+correspondent
+
+[[Page 79600]]
+
+account holders in preventing transactions involving United Bank 
+Limited UAE from accessing the U.S. financial system. FinCEN does not 
+require or expect a covered financial institution to obtain a 
+certification from any of its correspondent account holders that access 
+will not be provided to comply with this notice requirement.
+    Methods of compliance with the notice requirement could include, 
+for example, transmitting a notice by mail, fax, or email. The notice 
+should be transmitted whenever a covered financial institution knows or 
+has reason to believe that a foreign correspondent account holder 
+provides services to United Bank Limited UAE.
+    Special due diligence also includes implementing risk-based 
+procedures designed to identify any use of correspondent accounts to 
+process transactions involving United Bank Limited UAE. A covered 
+financial institution would be expected to apply an appropriate 
+screening mechanism to identify a funds transfer order that on its face 
+listed United Bank Limited UAE as the financial institution of the 
+originator or beneficiary, or otherwise referenced United Bank Limited 
+UAE in a manner detectable under the financial institution's normal 
+screening mechanisms. An appropriate screening mechanism could be the 
+mechanisms used by a covered financial institution to comply with 
+various legal requirements, such as commercially available software 
+programs used to comply with the economic sanctions programs 
+administered by the OFAC.
+4. Recordkeeping and Reporting
+    Proposed section 1010.669(b)(4) clarifies that the proposed rule 
+does not impose any reporting requirement upon any covered financial 
+institution that is not otherwise required by applicable law or 
+regulation. A covered financial institution must, however, document its 
+compliance with the notification requirement described above in section 
+1010.669(b)(3).
+
+VIII. Request for Comments
+
+    FinCEN is requesting comments for 30 days after the publication of 
+this NPRM. Given United Bank Limited UAE's consistent and longstanding 
+ties to facilitating transactions for illicit actors, FinCEN assesses 
+that a 30-day comment period for this NPRM strikes an appropriate 
+balance between ensuring sufficient time for notice to the public and 
+opportunity for comment on the proposed rule, while minimizing undue 
+national security risk posed to the U.S. financial system in processing 
+illicit transfers. FinCEN invites comments on all aspects of the 
+proposed rule, including the following specific matters:
+
+    1. FinCEN's proposal of a prohibition special measure five under 
+31 U.S.C. 5318A(b), as opposed to imposing special measures one 
+through four or imposing conditions under special measure five;
+    2. The effect of a special measure five prohibition on 
+remittances among family members;
+    3. The form and scope of the notice to certain correspondent 
+account holders that would be required under the rule; and
+    4. The appropriate scope of the due diligence requirements in 
+this proposed rule.
+
+IX. Executive Order 14294
+
+    Section 5 of Executive Order 14294 directs that all future notices 
+of proposed rulemaking (NPRMs) and final rules published in the Federal 
+Register, the violation of which may constitute criminal regulatory 
+offenses, should include a statement identifying that the rule or 
+proposed rule is a criminal regulatory offense and the authorizing 
+statute.\47\ Executive Order 14294 directs agencies to draft this 
+statement in consultation with the Department of Justice.
+---------------------------------------------------------------------------
+
+    \47\ Executive Order 14294, ``Fighting Overcriminalization in 
+Federal Regulations'' 90 FR 20363 (issued May 9, 2025; published May 
+14, 2025), <a href="https://www.federalregister.gov/executive-order/14294">https://www.federalregister.gov/executive-order/14294</a>.
+---------------------------------------------------------------------------
+
+    Executive Order 14294 further directs that the regulatory text of 
+all NPRMs and final rules with criminal consequences published in the 
+Federal Register after May 9, 2025, should explicitly state a mens rea 
+requirement for each element of a criminal regulatory offense, 
+accompanied by citations to the relevant provisions of the authorizing 
+statute.
+    Willful violations of any final regulations set forth in this 
+proposed rule may be subject to criminal penalties pursuant to 31 
+U.S.C. 5322 and regulations promulgated in 31 CFR Chapter X. The 
+statutory authority for criminal liability requires a mens rea of 
+willfulness as an element pursuant to 31 U.S.C. 5322(a) and 31 U.S.C. 
+5322(b). FinCEN's existing regulation, 31 CFR 1010.840, that sets out 
+criminal penalties for violations of regulations promulgated in 31 CFR 
+Chapter X also includes a mens rea of willfulness. In drafting this 
+statement, FinCEN has consulted with the Department of Justice.
+
+X. Regulatory Impact Analysis
+
+    FinCEN has analyzed this proposed rule under Executive Order 
+12866,\48\ Executive Order 13563,\49\ the Regulatory Flexibility Act 
+(RFA),\50\ the Unfunded Mandates Reform Act (UMRA),\51\ and the 
+Paperwork Reduction Act (PRA).\52\ As discussed above,\53\ the intended 
+effects of the imposition of special measure five with respect to 
+United Bank Limited UAE are twofold. The rule is expected to: (1) 
+combat and deter money laundering in facilitation of Iranian illicit 
+financing associated with United Bank Limited UAE; and (2) prevent 
+United Bank Limited UAE from using the U.S. financial system to enable 
+illicit financial activity. In the analysis below, FinCEN discusses the 
+economic effects that are expected to accompany adoption of the rule as 
+proposed and assesses such expectations in more granular detail. This 
+discussion includes an explanation of how the assumptions in FinCEN's 
+cost model and methodological choices have influenced FinCEN's 
+conclusions. The public is invited to comment on all aspects of 
+FinCEN's practice.\54\
+---------------------------------------------------------------------------
+
+    \48\ Executive Order 12866, Regulatory Planning and Review, 58 
+FR 51735 (issued Sept. 30, 1993; published Oct. 4, 1993).
+    \49\ Executive Order 13563, Improving Regulation and Regulatory 
+Review, 76 FR 3821 (issued Jan. 18, 2011; published Jan. 21, 2011).
+    \50\ 5 U.S.C. 601 et seq.
+    \51\ 2 U.S.C. 1532.
+    \52\ 44 U.S.C. 3507(a)(1)(D).
+    \53\ See supra Section VII.
+    \54\ See supra Section VIII; see also infra Section X.D.
+---------------------------------------------------------------------------
+
+A. Executive Orders
+
+    Executive Order 12866 directs agencies to assess costs and benefits 
+of available regulatory alternatives and, if regulation is necessary, 
+to select regulatory approaches that maximize net benefits (including 
+potential economic, environmental, public health and safety effects; 
+distributive impacts; and equity). Executive Order 13563 emphasizes the 
+importance of quantifying both costs and benefits, reducing costs, 
+harmonizing rules, and promoting flexibility.
+    This proposed rule is not a significant regulatory action under 
+section 3(f) of Executive Order 12866. Accordingly, a regulatory impact 
+analysis is not required.
+
+B. Regulatory Flexibility Act
+
+    When an agency issues a rulemaking proposal, the RFA requires the 
+agency to ``prepare and make available for public comment an initial 
+regulatory flexibility analysis'' that will ``describe the impact of 
+the proposed rule on small entities.'' \55\ However, section 605 of the 
+RFA allows an agency to certify a rule, in lieu of preparing an 
+analysis, if the proposed rulemaking is not expected to have a 
+significant economic impact on
+
+[[Page 79601]]
+
+a substantial number of small entities. For the reasons set forth 
+below, FinCEN believes certification is appropriate.
+---------------------------------------------------------------------------
+
+    \55\ 5 U.S.C. 603(a).
+---------------------------------------------------------------------------
+
+    As a threshold matter, it is unclear that the proposed rule could 
+reasonably be expected to affect any small covered financial 
+institutions. The population of affected covered financial institutions 
+under the proposed rule is limited to those financial institutions that 
+maintain foreign correspondent accounts. FinCEN is not in possession of 
+any data, studies, or qualitative evidence that any such covered 
+financial institution meets the applicable definitional criteria to be 
+deemed a ``small entity'' under the RFA.
+    Moreover, FinCEN assesses that if any covered financial institution 
+were a small entity, the changes in activity necessary to comply with 
+the proposed rule would be unlikely to have a significant economic 
+impact on such entity. Under the proposed section 1010.669(b)(1) of the 
+special measure, covered financial institutions would be prohibited 
+from opening or maintaining correspondent accounts for, or on behalf 
+of, United Bank Limited UAE. As discussed above in Section V.B, FinCEN 
+has not identified more than three U.S. financial institutions that 
+would be covered by the proposed rule that currently have such 
+accounts. Therefore, for any given covered financial institution, the 
+imposition of the proposed special measure would be more likely to 
+prevent future correspondent accounts from being opened with small 
+entities than require activity be undertaken with respect to currently 
+maintained accounts. Given the relatively small size of United Bank 
+Limited UAE as a financial institution operating outside of the United 
+States and little evidence of high levels of account opening activity, 
+the economic impact on small entities of continuing to forgo account 
+opening is not expected to be significant.
+    Under proposed sections 1010.669(b)(2) and (b)(3), covered 
+financial institutions would also be required to take reasonable 
+measures to detect and prevent use of their correspondent accounts to 
+process transactions involving United Bank Limited UAE. Neither set of 
+proposed required activities is expected to introduce new, significant 
+incremental burdens relative to covered financial institutions' current 
+obligations and ongoing diligence activities. For example, all U.S. 
+persons, including U.S. financial institutions, must comply with OFAC 
+sanctions, and covered U.S. financial institutions generally have 
+suspicious activity reporting requirements and systems in place to 
+screen transactions to comply with OFAC sanctions and section 311 
+special measures administered by FinCEN. FinCEN expects that most 
+affected institutions will be able to modify existing screening and 
+due-diligence systems without substantial new investment. Thus, the 
+special due diligence that would be required under the proposed rule--
+i.e., preventing the processing of transactions involving United Bank 
+Limited UAE and the transmittal of notification to certain 
+correspondent account holders--is not expected to require a significant 
+change in due diligence activities for small U.S. financial 
+institutions.
+    Finally, the recordkeeping and reporting requirements proposed in 
+section 1010.669(b)(4) would also not be expected to impose significant 
+costs on covered financial institutions, small or otherwise. The 
+records that would be required to satisfy proposed section (b)(4)(i) 
+are likely to be generated in the course of satisfying the requirements 
+proposed in sections 1010.669(b)(2) and (b)(3), and proposed section 
+(b)(4)(ii) clarifies that covered financial institutions would not be 
+required to report anything as a consequence of the proposed rule that 
+is not otherwise required to be reported by law or regulation.
+    For these reasons, FinCEN certifies that the proposals contained in 
+this rulemaking are not expected to have a significant impact on a 
+substantial number of small businesses.
+    FinCEN invites comments from members of the public who believe 
+there would be a significant economic impact on small entities from the 
+imposition of a prohibition under special measure five regarding United 
+Bank Limited UAE.
+
+C. Unfunded Mandates Reform Act
+
+    Section 202 of the UMRA requires that an agency prepare a budgetary 
+impact statement before promulgating a rule that may result in 
+expenditure by the state, local, and tribal governments, in the 
+aggregate, or by the private sector, of USD 193 million or more in any 
+one year (USD 100 million in 1995, adjusted for 
+inflation).<SUP>56 57</SUP> If a budgetary impact statement is 
+required, section 202 of the UMRA also requires an agency to identify 
+and consider a reasonable number of regulatory alternatives before 
+promulgating a rule.
+---------------------------------------------------------------------------
+
+    \56\ 2 U.S.C. 1532, Public Law 104-4 (Mar. 22, 1995).
+    \57\ The U.S. Bureau of Economic Analysis reports the annual 
+value of the gross domestic product implicit price deflator for 
+calendar year 1995 (the year UMRA was enacted) as 66.939 and as 
+128.974 for the calendar year 2025 (the most recent available). 
+Thus, the inflation-adjusted estimate for USD 100 million is 128.974 
+/ 66.939 x USD 100 million, or USD 192.7 million. U.S. Bureau of 
+Economic Analysis, Table 1.1.9. Implicit Price Deflators for Gross 
+Domestic Product, BEA Interactive Data Application, (last accessed 
+Feb. 22, 2026).
+---------------------------------------------------------------------------
+
+    FinCEN has determined that this proposed rule would not result in 
+expenditures by state, local, and tribal governments in the aggregate, 
+or by the private sector, of USD 193 million or more in any one year. 
+Accordingly, FinCEN has not prepared a budgetary impact statement or 
+further considered the regulatory alternatives outlined in Section VI.E 
+above within the framework of the UMRA.
+
+D. Paperwork Reduction Act
+
+    The recordkeeping and disclosure requirements contained in this 
+proposed rule that qualify as ``collections of information'' under the 
+PRA will be submitted to the Office of Management and Budget (OMB) for 
+review in accordance with the PRA.\58\ Under the PRA, an agency may not 
+conduct or sponsor, and a person is not required to respond to, a 
+collection of information unless it displays a valid control number 
+assigned by the OMB.\59\ Written comments and recommendations for the 
+proposed prohibition can be submitted by visiting <a href="http://www.reginfo.gov/public/do/PRAMain">www.reginfo.gov/public/do/PRAMain</a>. Find this particular document by selecting 
+``Currently under Review--Open for Public Comments'' or by using the 
+search function. Comments are welcome and must be received by January 
+4, 2027. In accordance with requirements of the PRA, 44 U.S.C. 
+3506(c)(2)(A), and its implementing regulations, 5 CFR part 1320, the 
+following information concerning the collection of information as 
+required by 31 CFR 1010.669 is presented to assist those persons 
+wishing to comment on the information collections.
+---------------------------------------------------------------------------
+
+    \58\ See 44 U.S.C. 3507(a)(1)(D). The PRA defines a ``collection 
+of information'' as ``the obtaining, causing to be obtained, 
+soliciting, or requiring the disclosure to third parties or the 
+public, of facts or opinions by or for an agency, regardless of form 
+or format, calling for either (i) answers to identical questions 
+posed to, or identical reporting or recordkeeping requirements 
+imposed on, ten or more persons, other than agencies, 
+instrumentalities, or employees of the United States; or (ii) 
+answers to questions posed to agencies, instrumentalities, or 
+employees of the United States which are to be used for general 
+statistical purposes[.]'' See 44 U.S.C. 3502(3).
+    \59\ 44 U.S.C. 3507(a)(3).
+---------------------------------------------------------------------------
+
+    The provisions in this proposed rule pertaining to the collection 
+of information can be found in sections 1010.669(b)(3) and 
+1010.669(b)(4). The notification requirement in section 
+1010.669(b)(3)(i)(A) is intended to aid cooperation from foreign 
+correspondent account holders in preventing transactions involving 
+United Bank
+
+[[Page 79602]]
+
+Limited UAE from being processed by the U.S. financial system. The 
+information required to be maintained by section 1010.669(b)(4)(i) 
+would be used by federal agencies and certain self-regulatory 
+organizations to verify compliance by covered financial institutions 
+with the notification requirement in section 1010.669(b)(3)(i)(A). The 
+collection of information would be mandatory.
+    Frequency: As required.
+    Description of Affected Financial Institutions: Only those covered 
+financial institutions defined in section 1010.669(a)(3) that are 
+engaged in correspondent banking with, or processing transactions 
+potentially involving, United Bank Limited UAE as defined in section 
+1010.669(a)(1) are expected to incur incremental economic effects.
+    Estimated Number of Potential Respondents: Approximately 14,554.
+
+      Table 1--Estimates of Covered Financial Institutions by Type
+------------------------------------------------------------------------
+             Financial institution type               Number of entities
+------------------------------------------------------------------------
+Banks with a Federal functional regulator \a\.......           \b\ 8,623
+Banks lacking a Federal functional regulator \c\....             \d\ 365
+Broker-dealers in securities (broker-dealers) \e\...           \f\ 3,277
+Futures commission merchants (FCMs) and Introducing              \h\ 954
+ brokers in commodities (IBs) \g\...................
+Mutual funds \i\....................................           \j\ 1,335
+------------------------------------------------------------------------
+\a\ See 31 CFR 1010.100(t)(1); see also 31 CFR 1010.100(d); 31 CFR
+  1020.210(a).
+\b\ This includes 4,336 Federal Deposit Insurance Corporation- (FDIC-)
+  insured depository institutions (i.e., federally regulated banks)
+  according to the FDIC's Quarterly Banking Profile for 2025. FDIC,
+  Quarterly Banking Profile (2026), Q4, p. iii, <a href="https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-fourth-quarter-2025.pdf">https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-fourth-quarter-2025.pdf</a>. It also includes 4,287 National Credit Union Administration-
+  insured credit unions as of December 31, 2025, according to the
+  National Credit Union Administration's Quarterly Credit Union Data
+  Summary: 2025 Q4. National Credit Union Administration, Quarterly
+  Credit Union Data Summary: 2025 Q4, p. i, <a href="https://ncua.gov/files/publications/analysis/quarterly-data-summary-2025-Q4.pdf">https://ncua.gov/files/publications/analysis/quarterly-data-summary-2025-Q4.pdf</a>.
+\c\ 31 CFR 1020.210(b).
+\d\ The Board of Governors of the Federal Reserve System, Master Account
+  and Services Database, <a href="https://www.federalreserve.gov/paymentsystems/master-account-and-services-database-existing-access.htm">https://www.federalreserve.gov/paymentsystems/master-account-and-services-database-existing-access.htm</a>. The Master
+  Account and Services Database contains data as of November 30, 2025,
+  on financial institutions that use Federal Reserve Bank financial
+  services, including those with no additional Federal regulator. FinCEN
+  used this data to identify 365 banks and credit unions with no
+  additional Federal regulator using Federal Reserve Bank financial
+  services.
+\e\ 31 CFR 1010.100(t)(2).
+\f\ This estimate is based on U.S. Securities and Exchange Commission
+  (SEC) data on active broker-dealers. SEC, Company Information About
+  Active Broker-Dealers, <a href="https://www.sec.gov/foia-services/frequently-requested-documents/company-information-about-active-broker-dealers">https://www.sec.gov/foia-services/frequently-requested-documents/company-information-about-active-broker-dealers</a>
+  (which listed 3,277 active broker-dealers registered with the SEC as
+  of December 31, 2025).
+\g\ 31 CFR 1010.100(t)(8), (9).
+\h\ According to the Commodity Futures Trading Commission data on FCMs,
+  there were 66 FCMs as of December 31, 2025. Commodity Futures Trading
+  Commission, Financial Data for FCMs, <a href="https://www.cftc.gov/MarketReports/financialfcmdata/index.htm">https://www.cftc.gov/MarketReports/financialfcmdata/index.htm</a>. The number of IBs as of
+  December 31, 2025 (888) was obtained from the National Futures
+  Association, ``Membership and Directories'' website. National Futures
+  Association, Membership and Directories, <a href="https://www.nfa.futures.org/registration-membership/membership-and-directories.html">https://www.nfa.futures.org/registration-membership/membership-and-directories.html</a>. Because
+  deduplication of entities registered as both FCMs and IBs was not
+  feasible, this estimate may double-count some entities registered in
+  both categories. FinCEN, however, believes this subpopulation may be
+  small.
+\i\  See 31 CFR 1010.100(t)(10); see also 31 CFR 1010.100(gg).
+\j\ This estimate is based on the number of registered investment
+  companies filing Form N-1A in SEC's Annual Registered Investment
+  Company Update: Form N-CEN Data, Period Ending December 2025. SEC,
+  Annual Registered Investment Company Update: Form N-CEN Data, Period
+  Ending December 2025 (May 2026), table 1.3, p. 4, <a href="https://www.sec.gov/files/annual-registered-investment-company-update-20260512.pdf">https://www.sec.gov/files/annual-registered-investment-company-update-20260512.pdf</a>.
+
+    Estimated Number of Expected Respondents: Approximately 128.\60\
+---------------------------------------------------------------------------
+
+    \60\ While this proposed regulation would apply to all covered 
+institutions described in Table 1, in practice the burden would only 
+be imposed on select institutions that maintain correspondent 
+accounts for foreign banks. Table 2 presents an estimate of this 
+subpopulation of banks, broker-dealers, FCMs and IBs, and mutual 
+funds based on data from the most recently concluded calendar year.
+---------------------------------------------------------------------------
+
+    FinCEN's estimate of expected respondents is based on its 
+observation of total populations demonstrating capacity or maintenance 
+of correspondent accounts as defined by the proposed rule. As noted 
+above, the observed number of covered financial institutions that 
+maintain direct correspondent accounts included in those proposed to be 
+affected by this NPRM is considerably lower (three, or approximately 
+two percent of projected expected affected respondents). As such, the 
+PRA burden estimates presented in the following analysis are likely to 
+be conservative and may overstate the burden that would be incurred in 
+practice.
+
+      Table 2--Estimates of Affected Financial Institutions by Type
+------------------------------------------------------------------------
+             Financial institution type               Number of entities
+------------------------------------------------------------------------
+Banks with a Federal functional regulator...........              \a\ 66
+Banks lacking a Federal functional regulator........              \b\ 12
+Broker-dealers......................................              \c\ 29
+FCMs and IBs........................................               \d\ 9
+Mutual funds........................................              \e\ 12
+------------------------------------------------------------------------
+\a\ Data are from the Federal Financial Institution Examination Council
+  Central Data Repository for Reports of Condition and Income (Call
+  Reports) and Uniform Bank Performance Reports, available for most FDIC-
+  insured institutions. Using this source of data, FinCEN determines
+  that as of Q4 2025, approximately 66 banks (as defined by FinCEN
+  regulations, see 31 CFR 1010.100(d)) would be affected by this
+  proposed rule in any given year. Specifically, as of Q4 2025, there
+  were approximately 66 banks that reported non-zero values for deposit
+  liabilities of banks in foreign countries. Deposit liabilities in a
+  foreign country is an indication that a bank maintains correspondent
+  accounts with a foreign financial institution.
+
+[[Page 79603]]
+
+ 
+\b\ The Board of Governors of the Federal Reserve System Master Account
+  and Services Database contains data on financial institutions that use
+  Federal Reserve Bank financial services, including those with no
+  additional Federal regulator. FinCEN used this data to identify an
+  additional 12 international banking entities with no additional
+  Federal regulator and that do not file Call Reports, but that are also
+  likely to maintain correspondent accounts with a foreign financial
+  institution.
+\c\ Broker-dealers, unless they are publicly traded, are not required to
+  make reports indicating whether they have foreign correspondent
+  accounts or hold foreign deposits. FinCEN reviewed financial statement
+  data from 10-Q and 6-K filings with the SEC and identified nine
+  publicly traded broker-dealers with U.S. operations that reported
+  foreign deposits. FinCEN also examined Suspicious Activity Reports
+  filed by broker-dealers in 2024 to identify another two non-publicly
+  traded broker-dealers who appeared likely to be maintaining foreign
+  deposits. However, because many broker-dealers are not publicly
+  traded--so there may be less information about their business publicly
+  available--and because many did not file Suspicious Activity Reports,
+  FinCEN conservatively estimates that the proportion of broker-dealers
+  with foreign correspondent accounts is similar to the proportion for
+  banks (approximately 0.9 percent). 0.9 percent of 3,277 active broker-
+  dealers is approximately 29 broker-dealers assumed to have foreign
+  correspondent accounts.
+\d\ FCMs, IBs, and mutual funds generally use intermediary U.S. banks to
+  move and maintain client deposits and funds for investment. Therefore,
+  it is unlikely that many of these institutions maintain direct
+  correspondent accounts with foreign financial institutions outside of
+  their existing upstream banking relationships. However, because these
+  institutions may in some cases receive deposits from, make payments or
+  other disbursements, or otherwise transact directly with foreign
+  financial institutions, FinCEN conservatively estimates that the
+  proportion of FCMs, IBs, and mutual funds with foreign correspondent
+  accounts is similar to the proportion for banks (approximately 0.9
+  percent). 0.9 percent of 954 active FCMs and IBs is approximately nine
+  FCMs and IBs assumed to have foreign correspondent accounts.
+\e\ 0.9 percent of 1,335 active mutual funds is approximately 12 mutual
+  funds assumed to have foreign correspondent accounts.
+
+    Estimated Average Annual Burden in Hours per Affected Financial 
+Institution: Imposing special measure five as described in this 
+proposed rule is expected to result in a new, incremental recordkeeping 
+and disclosure burden on certain covered financial institutions as 
+described above. Each anticipated component of this is outlined below.
+    Each affected covered financial institution is expected to incur 
+recordkeeping and disclosure burdens associated with preparing and 
+retaining the materials necessary to demonstrate compliance with the 
+proposed requirements. This is expected to include records related to:
+    A. Documenting the reasonable steps the financial institution 
+undertakes to ensure no transactions involving United Bank Limited UAE 
+are processed for a foreign correspondent account, including:
+
+    1. Any investigative activities undertaken when the financial 
+institution knows or has reason to believe that a foreign bank's 
+correspondent account has been or is being used to process 
+transactions involving United Bank Limited UAE.
+    2. Any subsequent activities undertaken to prevent such access, 
+including, where necessary, termination of the correspondent 
+account.
+
+    B. Notifying, and documenting that the financial institution has 
+provided notice to, foreign correspondent account holders that the 
+financial institution knows or has reason to believe provide services 
+to United Bank Limited UAE, informing such correspondents that they may 
+not provide United Bank Limited UAE with access to the correspondent 
+account maintained at the financial institution.
+    C. Documenting the reasonable steps it took with respect to special 
+due diligence requirements, including but not limited to, the reasoning 
+that informed decisions to adopt (or not adopt) new measures adding to 
+its existing risk-based approach, and those new measures, if adopted.
+    The estimated average annual burden associated with the collection 
+of information in this proposed rule is, in total, one business day, or 
+eight hours per affected financial institution.
+    Estimated Aggregate Annual Burden in Year One: Approximately 1,024 
+hours.\61\
+---------------------------------------------------------------------------
+
+    \61\ 128 expected respondents multiplied by eight hours per 
+respondent equals 1,024 aggregate annual burden hours in year one.
+---------------------------------------------------------------------------
+
+    Estimated Aggregate Annual Cost in Year One: Approximately USD 
+130,079.\62\
+---------------------------------------------------------------------------
+
+    \62\ The wage rate applied here is a general composite hourly 
+wage (USD 89.24), scaled by a private-sector benefits factor of 1.42 
+(USD 127.03 = USD 89.24 x 1.42). Note, this calculation was 
+performed using unrounded values. This incorporates Bureau of Labor 
+Statistics (BLS) mean wage data associated with the six occupational 
+codes (11-1010: Chief Executives; 11-3021: Computer and Information 
+Systems Managers; 11-3031: Financial Managers; 13-1041: Compliance 
+Officers; 23-1010: Lawyers and Judicial Law Clerks; 43-3099: 
+Financial Clerks, All Other) for each of the nine groupings of North 
+American Industry Classification System industry codes that FinCEN 
+determined are most directly comparable to its 11 categories of 
+potentially affected financial institutions as delineated in 31 CFR 
+parts 1020 to 1030. See BLS, May 2025--National industry-specific 
+and by ownership, <a href="https://www.bls.gov/oes/tables.htm">https://www.bls.gov/oes/tables.htm</a>. Given that 
+many occupations provide benefits beyond wages (e.g., insurance and 
+paid leave), FinCEN applies the private sector benefit factor to the 
+unloaded wage rate to reflect the total cost to the employer. The 
+benefit factor is the ratio of total compensation (which includes 
+wages and benefits) to wages. Total compensation = USD 45.65 and 
+Wages and salaries = USD 32.07 (1.42 = USD 45.65 / USD 32.07) as of 
+June 2025, based on the private industry workers series data 
+downloaded from BLS. BLS, Employer Costs for Employee Compensation--
+June 2025, <a href="https://www.bls.gov/news.release/archives/ecec_09122025.pdf">https://www.bls.gov/news.release/archives/ecec_09122025.pdf</a>. 1,024 aggregate burden hours in year one 
+multiplied by USD 127.03 per hour equals an aggregate cost of USD 
+130,079 in year one.
+---------------------------------------------------------------------------
+
+    In subsequent years, FinCEN estimates that the average annual 
+burden associated with the collection of information would be 
+significantly reduced.\63\ FinCEN expects that the ongoing burden of 
+compliance with FinCEN special measures would primarily accrue in 
+connection with the opening of new foreign correspondent accounts, at 
+which point a covered financial institution would need to ensure that 
+new account holders receive information on entities subject to special 
+measures and agree not to conduct transactions on their behalf. FinCEN 
+has previously estimated that financial institutions that maintain 
+foreign correspondent accounts will open an average of ten new accounts 
+per year.\64\ FinCEN expects the time burden of special measure 
+compliance associated with these new accounts would not exceed 15 
+minutes (0.25 hours) per affected financial institution.
+---------------------------------------------------------------------------
+
+    \63\ Refer to discussion of how compliance with the proposed 
+rule is expected to be integrated into covered financial 
+institutions' broader OFAC sanctions and 311 special measures 
+compliance activities at Section X.B.
+    \64\ See FinCEN, Agency Information Collection Activities; 
+Proposed Renewal; Comment Request; Renewal Without Change of 
+Prohibition on Correspondent Accounts for Foreign Shell Banks; 
+Records Concerning Owners of Foreign Banks and Agents for Service of 
+Legal Process, 90 FR 21987, 21994 (May 22, 2025).
+---------------------------------------------------------------------------
+
+    Table 3 presents a summary of FinCEN's PRA burden estimates as 
+expected to accrue during the first three years in which the rule is 
+effective and provides a basis for the expected average annual costs as 
+estimated over the same time horizon.
+
+[[Page 79604]]
+
+
+
+                               Table 3--PRA Three-Year Pro Forma Burden Estimates
+----------------------------------------------------------------------------------------------------------------
+                                                           Number of       Burden hours per    Aggregate burden
+                        Year                              respondents         respondent             hours
+----------------------------------------------------------------------------------------------------------------
+1...................................................                 128                8.00            1,024.00
+2...................................................                 128                0.25               32.00
+3...................................................                 128                0.25               32.00
+                                                     -----------------------------------------------------------
+    Average.........................................                 128                2.83              362.67
+----------------------------------------------------------------------------------------------------------------
+
+    Estimated Three-Year Average Aggregate Annual Burden: Approximately 
+363 hours on average, per year.\65\
+---------------------------------------------------------------------------
+
+    \65\ This estimate is the average of 1,024 expected burden hours 
+in year one of implementation and 32 hours in years two and three, 
+respectively, rounded to the nearest whole hour.
+---------------------------------------------------------------------------
+
+    Estimated Three-Year Average Aggregate Annual Cost: Approximately 
+USD 46,111.89.\66\
+---------------------------------------------------------------------------
+
+    \66\ An average aggregate annual burden over years one through 
+three of 363 hours multiplied by USD 127.03 per hour equals an 
+average aggregate annual cost of USD 46,111.89.
+---------------------------------------------------------------------------
+
+    General Request for Comments: Comments are invited on: (1) whether 
+the collection of information that, as described in this PRA analysis, 
+would be required by proposed section 1010.669 is necessary for the 
+proper performance of the mission of FinCEN, including whether the 
+information would have practical utility; (2) the accuracy of FinCEN's 
+estimate of the burden of the proposed collection of information; (3) 
+ways to enhance the quality, utility, and clarity of the information 
+required to be maintained; (4) ways to minimize the burden of the 
+required collection of information, including through the use of 
+automated collection techniques or other forms of information 
+technology; and (5) estimates of capital or start-up costs and costs of 
+operation, maintenance, and purchase of services to report the 
+information.
+
+List of Subjects in 31 CFR Part 1010
+
+    Administrative practice and procedure, Banks, Banking, Brokers, 
+Crime, Foreign banking, Terrorism.
+
+Authority and Issuance
+
+    For the reasons set forth in the preamble, FinCEN proposes amending 
+31 CFR part 1010 as follows:
+
+PART 1010--GENERAL PROVISIONS
+
+0
+1. The authority citation for part 1010 continues to read as follows:
+
+    Authority:  12 U.S.C. 1829b and 1951-1959; 31 U.S.C. 5311-5314, 
+5316-5336; title III, sec. 314, Pub. L. 107-56, 115 Stat. 307; sec. 
+2006, Pub. L. 114-41, 129 Stat. 458-459; sec. 701 Pub. L. 114-74, 
+129 Stat. 599; sec. 6403, Pub. L. 116-283, 134 Stat. 3388.
+
+0
+2. Add Sec.  1010.669 to read as follows:
+
+
+Sec.  1010.669  Special measures regarding United Bank Limited UAE.
+
+    (a) Definitions. For purposes of this section, the following terms 
+have the following meanings.
+    (1) United Bank Limited UAE. The term ``United Bank Limited UAE'' 
+means all branches of United Bank Limited located in the United Arab 
+Emirates as well as any other offices, branches, affiliates, or 
+subsidiaries of United Bank Limited located in the United Arab 
+Emirates. Pakistan-based United Bank Limited, and its offices, 
+branches, affiliates, and operations in countries other than the United 
+Arab Emirates are expressly excluded from the definition of ``United 
+Bank Limited UAE''.
+    (2) Correspondent account. The term ``correspondent account'' has 
+the same meaning as provided in 1010.605(c)(l)(ii).
+    (3) Covered financial institution. The term ``covered financial 
+institution'' has the same meaning as provided in 1010.605(e)(1).
+    (4) Financial institution operating outside of the United States. 
+The term ``financial institution operating outside of the United 
+States'' means any business or agency operating, in whole or in part, 
+outside of the United States that engages in any activity which is 
+similar to, related to, or a substitute for any activity in which any 
+financial institution, as defined in 31 U.S.C. 5312(a)(2), engages.
+    (5) Foreign banking institution. The term ``foreign banking 
+institution'' means a bank organized under foreign law, or an agency, 
+branch, or office located outside the United States of a bank. The term 
+does not include an agent, agency, branch, or office within the United 
+States of a bank organized under foreign law.
+    (6) Subsidiary. The term ``subsidiary'' means a company of which 
+more than 50 percent of the voting stock or an otherwise controlling 
+interest is owned by another company.
+    (b) Prohibition on accounts and due diligence requirements for 
+covered financial institutions--(1) Prohibition on opening or 
+maintaining correspondent accounts for United Bank Limited UAE. A 
+covered financial institution shall not open or maintain in the United 
+States a correspondent account for, or on behalf of, United Bank 
+Limited UAE.
+    (2) Prohibition on processing transactions involving United Bank 
+Limited UAE. A covered financial institution shall take reasonable 
+steps not to process a transaction for the correspondent account in the 
+United States of a foreign banking institution if such a transaction 
+involves United Bank Limited UAE.
+    (3) Special due diligence of correspondent accounts to prohibit 
+transactions. (i) A covered financial institution shall apply special 
+due diligence to its foreign correspondent accounts that is reasonably 
+designed to guard against their use to process transactions involving 
+United Bank Limited UAE. At a minimum, that special due diligence must 
+include:
+    (A) Notifying those foreign correspondent account holders that the 
+covered financial institution knows or has reason to believe provide 
+services to United Bank Limited UAE that such correspondents may not 
+provide United Bank Limited UAE with access to the correspondent 
+account maintained at the covered financial institution; and
+    (B) Taking reasonable steps to identify any use of its foreign 
+correspondent accounts by United Bank Limited UAE, to the extent that 
+such use can be determined from transactional records maintained in the 
+covered financial institution's normal course of business.
+    (ii) A covered financial institution shall take a risk-based 
+approach when deciding what, if any, other due diligence measures it 
+reasonably must adopt to guard against the use of its foreign 
+correspondent accounts to process transactions involving United Bank 
+Limited UAE.
+    (iii) A covered financial institution that knows or has reason to 
+believe that a foreign bank's correspondent account has been or is 
+being used to process transactions involving United Bank Limited UAE 
+shall take all appropriate steps to further investigate and prevent 
+such access, including the notification
+
+[[Page 79605]]
+
+of its correspondent account holder under paragraph (b)(3)(i)(A) of 
+this section and, where necessary, termination of the correspondent 
+account.
+    (4) Recordkeeping and reporting.(i) A covered financial institution 
+is required to document its compliance with the notification 
+requirement set forth in this section.
+    (ii) Nothing in paragraph (b) of this section shall require a 
+covered financial institution to report any information not otherwise 
+required to be reported by law or regulation.
+
+Jenna H. Casanova,
+Acting Director, Financial Crimes Enforcement Network.
+[FR Doc. 2026-24633 Filed 12-3-26; 8:45 am]
+BILLING CODE 4810-02-P
+
+
+</pre></body>
+</html>

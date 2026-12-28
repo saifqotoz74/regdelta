@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regdelta — regulatory change, resolved into policy</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="rail">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 19h18M5 19V9m5 10V5m5 14v-7m5 7V7" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+      <span>regdelta</span>
+    </div>
+    <nav id="nav">
+      <a href="#/overview" data-route="overview">Overview</a>
+      <a href="#/feed" data-route="feed">Change feed</a>
+      <a href="#/review" data-route="review">Review queue <span class="badge" id="pendingBadge"></span></a>
+      <a href="#/policies" data-route="policies">Policy library</a>
+      <a href="#/audit" data-route="audit">Audit trail</a>
+    </nav>
+    <div class="rail-foot">
+      <div class="source"><span class="dot live"></span> Federal Register API</div>
+      <div class="tiny">v0.1 · deterministic extraction</div>
+    </div>
+  </aside>
+  <main id="view" class="view"><div class="loading">Loading…</div></main>
+</div>
+<div id="drawer" class="drawer" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
